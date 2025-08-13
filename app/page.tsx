@@ -433,7 +433,8 @@ export default function HomePage() {
                   By Air
                 </h2>
                 <p className="text-sm font-roboto text-gray-700 leading-relaxed mb-4 text-center">
-                 RGIA, Hyderabad is the nearest airport, approximately 64 km from the campus.
+                  RGIA, Hyderabad is the nearest airport, approximately 64 km
+                  from the campus.
                 </p>
                 <ul className="text-xs font-roboto text-gray-600 space-y-2 text-left">
                   <li className="flex items-start">
@@ -475,7 +476,8 @@ export default function HomePage() {
                   By Train
                 </h3>
                 <p className="text-sm font-roboto text-gray-700 leading-relaxed mb-4 text-center">
-                  SC Junction is the nearest railway station, approximately 50 km from the campus.
+                  SC Junction is the nearest railway station, approximately 50
+                  km from the campus.
                 </p>
                 <ul className="text-xs font-roboto text-gray-600 space-y-2 text-left">
                   <li className="flex items-start">
@@ -566,7 +568,8 @@ export default function HomePage() {
                   Metro Route
                 </h3>
                 <p className="text-sm font-roboto text-gray-700 leading-relaxed mb-4 text-center">
-                  Secunderabad-East Metro station about 600 meters from the SC Junction station.
+                  Secunderabad-East Metro station about 600 meters from the SC
+                  Junction station.
                 </p>
                 <ul className="text-xs font-roboto text-gray-600 space-y-3 text-left">
                   <li className="flex items-start">

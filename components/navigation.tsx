@@ -1,23 +1,24 @@
-"use client"
+"use client";
 
-import { useState, useEffect } from "react"
-import Link from "next/link"
-import { usePathname } from "next/navigation"
-import { Menu, X } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { useState, useEffect } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { usePathname } from "next/navigation";
+import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export default function Navigation() {
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
-  const [isScrolled, setIsScrolled] = useState(false)
-  const pathname = usePathname()
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10)
-    }
-    window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
-  }, [])
+      setIsScrolled(window.scrollY > 10);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const navItems = [
     { href: "/", label: "Home" },
@@ -25,7 +26,7 @@ export default function Navigation() {
     { href: "/speakers", label: "Speakers" },
     { href: "/registration", label: "Registration" },
     { href: "/schedule", label: "Schedule" },
-  ]
+  ];
 
   return (
     <nav
@@ -36,11 +37,20 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2 group">
-            <div className="text-2xl font-sansation font-bold text-brand-primary group-hover:scale-105 transition-transform duration-200">
-              Chemspirit
-            </div>
-            <div className="text-xl font-roboto text-white">2025</div>
+          <Link href="/" className="flex items-center space-x-3 group">
+            <Image
+              src="/logo.png"
+              alt="Chemspirit 2025 Logo"
+              width={125}
+              height={40}
+              className="group-hover:scale-105 transition-transform duration-200"
+            />
+            {/* <div className="flex items-center space-x-2">
+              <div className="text-2xl font-sansation font-bold text-brand-primary group-hover:scale-105 transition-transform duration-200">
+                Chemspirit
+              </div>
+              <div className="text-xl font-roboto text-white">2025</div>
+            </div> */}
           </Link>
 
           {/* Desktop Navigation */}
@@ -50,7 +60,9 @@ export default function Navigation() {
                 key={item.href}
                 href={item.href}
                 className={`relative font-roboto font-medium transition-all duration-200 hover:scale-105 ${
-                  pathname === item.href ? "text-light-accent" : "text-white hover:text-light-accent"
+                  pathname === item.href
+                    ? "text-light-accent"
+                    : "text-white hover:text-light-accent"
                 }`}
                 aria-current={pathname === item.href ? "page" : undefined}
               >
@@ -101,5 +113,5 @@ export default function Navigation() {
         )}
       </div>
     </nav>
-  )
+  );
 }

@@ -1,5 +1,5 @@
-import Link from "next/link"
-import { Mail, Phone, MapPin, ExternalLink } from "lucide-react"
+import Link from "next/link";
+import { Mail, Phone, MapPin, ExternalLink } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -8,7 +8,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Contact Information */}
           <div className="lg:col-span-2">
-            <h3 className="text-xl font-sansation font-bold text-brand-primary mb-4">Contact Us</h3>
+            <h3 className="text-xl font-sansation font-bold text-brand-primary mb-4">
+              Contact Us
+            </h3>
             <div className="space-y-3">
               <div className="flex items-start space-x-3">
                 <Mail className="w-5 h-5 text-light-accent mt-0.5 flex-shrink-0" />
@@ -45,7 +47,9 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-xl font-sansation font-bold text-brand-primary mb-4">Quick Links</h3>
+            <h3 className="text-xl font-sansation font-bold text-brand-primary mb-4">
+              Quick Links
+            </h3>
             <div className="space-y-2">
               <Link
                 href="/committee"
@@ -76,10 +80,13 @@ export default function Footer() {
 
           {/* About & External Links */}
           <div>
-            <h3 className="text-xl font-sansation font-bold text-brand-primary mb-4">About</h3>
+            <h3 className="text-xl font-sansation font-bold text-brand-primary mb-4">
+              About
+            </h3>
             <p className="text-gray-300 font-roboto leading-relaxed mb-4 text-sm">
-              An international chemistry conference bringing together researchers, academics, and industry professionals
-              to share cutting-edge research and innovations in chemistry.
+              An international chemistry conference bringing together
+              researchers, academics, and industry professionals to share
+              cutting-edge research and innovations in chemistry.
             </p>
             <div className="space-y-2">
               <a
@@ -107,20 +114,12 @@ export default function Footer() {
         <div className="border-t border-gray-600 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 font-roboto text-sm text-center md:text-left">
-              © 2025 Chemspirit. All rights reserved. | Department of Chemistry, IIT Hyderabad
-            </p>
-            <p className="text-gray-400 font-roboto text-xs text-center md:text-right">
-              <Link href="#" className="hover:text-light-accent transition-colors duration-200">
-                Accessibility Statement
-              </Link>
-              {" | "}
-              <Link href="#" className="hover:text-light-accent transition-colors duration-200">
-                Privacy Policy
-              </Link>
+              © 2025 Chemspirit. All rights reserved. | Department of Chemistry,
+              IIT Hyderabad
             </p>
           </div>
         </div>
       </div>
     </footer>
-  )
+  );
 }

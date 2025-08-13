@@ -1,26 +1,33 @@
-import type React from "react"
-import type { Metadata } from "next"
-import { Roboto } from "next/font/google"
-import "./globals.css"
+import type React from "react";
+import type { Metadata } from "next";
+import { Roboto } from "next/font/google";
+import "./globals.css";
 
 const roboto = Roboto({
   subsets: ["latin"],
   weight: ["300", "400", "500", "700"],
   display: "swap",
   variable: "--font-roboto",
-})
+});
 
 export const metadata: Metadata = {
   title: "Chemspirit 2025 - International Chemistry Conference",
   description:
     "Join us at Chemspirit 2025, an international chemistry conference at IIT Hyderabad featuring cutting-edge research, renowned speakers, and networking opportunities.",
-  keywords: "chemistry conference, international conference, IIT Hyderabad, chemical research, academic conference",
+  keywords:
+    "chemistry conference, international conference, IIT Hyderabad, chemical research, academic conference",
   authors: [{ name: "Department of Chemistry, IIT Hyderabad" }],
   creator: "IIT Hyderabad",
   publisher: "IIT Hyderabad",
+  icons: {
+    icon: "/favicon.png",
+    shortcut: "/favicon.png",
+    apple: "/favicon.png",
+  },
   openGraph: {
     title: "Chemspirit 2025 - International Chemistry Conference",
-    description: "Join us at Chemspirit 2025, an international chemistry conference at IIT Hyderabad",
+    description:
+      "Join us at Chemspirit 2025, an international chemistry conference at IIT Hyderabad",
     type: "website",
     locale: "en_US",
     siteName: "Chemspirit 2025",
@@ -28,7 +35,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Chemspirit 2025 - International Chemistry Conference",
-    description: "Join us at Chemspirit 2025, an international chemistry conference at IIT Hyderabad",
+    description:
+      "Join us at Chemspirit 2025, an international chemistry conference at IIT Hyderabad",
   },
   robots: {
     index: true,
@@ -39,12 +47,12 @@ export const metadata: Metadata = {
     },
   },
   generator: "v0.app",
-}
+};
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode
+  children: React.ReactNode;
 }>) {
   return (
     <html lang="en" className={roboto.variable}>
@@ -53,10 +61,13 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Sansation:wght@300;400;700&display=swap"
           rel="stylesheet"
         />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
         <meta name="theme-color" content="#85bd58" />
       </head>
       <body className="font-roboto antialiased">{children}</body>
     </html>
-  )
+  );
 }
