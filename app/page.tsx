@@ -12,6 +12,7 @@ import {
   CarTaxiFrontIcon,
   CarFront,
 } from "lucide-react";
+import { Analytics } from "@vercel/analytics/next";
 
 export default function HomePage() {
   return (
@@ -620,6 +621,7 @@ export default function HomePage() {
 
       <ScrollToTop />
       <Footer />
+      <Analytics />
     </div>
   );
 }
