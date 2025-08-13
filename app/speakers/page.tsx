@@ -1,0 +1,509 @@
+import Navigation from "@/components/navigation";
+import Footer from "@/components/footer";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+
+interface Speaker {
+  name: string;
+  affiliation: string;
+  title: string;
+  researchAreas: string[];
+  image: string;
+  bio: string;
+}
+
+const invitedSpeakers: Speaker[] = [
+  {
+    name: "M. Carmen Galan",
+    affiliation: "University of Bristol, UK",
+    title: "Professor",
+    researchAreas: [
+      "Carbohydrate Chemistry",
+      "Chemical Biology",
+      "Glycobiology",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in carbohydrate chemistry and chemical biology applications.",
+  },
+  {
+    name: "Alexei V. Demchenko",
+    affiliation: "Saint Louis University, USA",
+    title: "Professor",
+    researchAreas: [
+      "Carbohydrate Chemistry",
+      "Glycosylation",
+      "Synthetic Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in carbohydrate synthesis and glycosylation reactions.",
+  },
+  {
+    name: "Pawel Dydio",
+    affiliation: "University of Cambridge, UK",
+    title: "Professor",
+    researchAreas: [
+      "Catalysis",
+      "Asymmetric Synthesis",
+      "Organometallic Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in asymmetric catalysis and organometallic chemistry.",
+  },
+  {
+    name: "Matthias Beller",
+    affiliation: "LIKAT, Rostock, Germany",
+    title: "Professor",
+    researchAreas: ["Catalysis", "Green Chemistry", "Sustainable Synthesis"],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in sustainable catalysis and green chemistry.",
+  },
+  {
+    name: "Buddhadeb Chattopadhyay",
+    affiliation: "IISER Pune, India",
+    title: "Professor",
+    researchAreas: [
+      "Organic Synthesis",
+      "C-H Activation",
+      "Medicinal Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in C-H activation and synthetic methodology development.",
+  },
+  {
+    name: "Akkattu Biju",
+    affiliation: "IISc Bangalore, India",
+    title: "Professor",
+    researchAreas: [
+      "Organic Synthesis",
+      "N-Heterocyclic Carbenes",
+      "Catalysis",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Specialist in N-heterocyclic carbene catalysis and organic synthesis.",
+  },
+  {
+    name: "Debabrata Maiti",
+    affiliation: "IIT Bombay, India",
+    title: "Professor",
+    researchAreas: ["C-H Activation", "Catalysis", "Synthetic Methodology"],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in C-H activation and synthetic methodology.",
+  },
+  {
+    name: "Michaela Wimmerova",
+    affiliation: "Masaryk University, Czech Republic",
+    title: "Professor",
+    researchAreas: ["Structural Biology", "Protein Chemistry", "Glycobiology"],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in structural biology and protein-carbohydrate interactions.",
+  },
+  {
+    name: "Santanu Mukherjee",
+    affiliation: "IISc Bangalore, India",
+    title: "Professor",
+    researchAreas: [
+      "Organocatalysis",
+      "Asymmetric Synthesis",
+      "Methodology Development",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in organocatalysis and asymmetric synthesis.",
+  },
+  {
+    name: "Sebastian Wohlrab",
+    affiliation: "LIKAT, Rostock, Germany",
+    title: "Professor",
+    researchAreas: [
+      "Heterogeneous Catalysis",
+      "Materials Chemistry",
+      "Sustainable Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in heterogeneous catalysis and sustainable chemistry.",
+  },
+  {
+    name: "Charles Loh",
+    affiliation: "University College Dublin, Ireland",
+    title: "Professor",
+    researchAreas: [
+      "Organic Synthesis",
+      "Natural Products",
+      "Medicinal Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Specialist in natural product synthesis and medicinal chemistry.",
+  },
+  {
+    name: "Jyotirmayee Dash",
+    affiliation: "IACS, Kolkata, India",
+    title: "Professor",
+    researchAreas: [
+      "Supramolecular Chemistry",
+      "Chemical Biology",
+      "Nucleic Acids",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in supramolecular chemistry and nucleic acid interactions.",
+  },
+  {
+    name: "Dhevalapally B. Ramachary",
+    affiliation: "University of Hyderabad, India",
+    title: "Professor",
+    researchAreas: [
+      "Organocatalysis",
+      "Asymmetric Synthesis",
+      "Green Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in organocatalysis and green synthetic methods.",
+  },
+  {
+    name: "Venkata Narayana Kalevaru",
+    affiliation: "LIKAT Rostock, Germany",
+    title: "Professor",
+    researchAreas: [
+      "Heterogeneous Catalysis",
+      "Oxidation Chemistry",
+      "Industrial Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in heterogeneous catalysis and industrial chemical processes.",
+  },
+  {
+    name: "Raghavan B. Sunoj",
+    affiliation: "IIT Bombay, India",
+    title: "Professor",
+    researchAreas: [
+      "Computational Chemistry",
+      "Catalysis",
+      "Reaction Mechanisms",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in computational chemistry and catalytic mechanisms.",
+  },
+  {
+    name: "Ganesh Venkataraman",
+    affiliation: "IIT Kharagpur, India",
+    title: "Professor",
+    researchAreas: [
+      "Organic Synthesis",
+      "Methodology Development",
+      "Natural Products",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in synthetic methodology and natural product chemistry.",
+  },
+  {
+    name: "Pintu Kumar Mandal",
+    affiliation: "CSIR-CDRI Lucknow, India",
+    title: "Principal Scientist",
+    researchAreas: [
+      "Medicinal Chemistry",
+      "Drug Discovery",
+      "Chemical Biology",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Specialist in medicinal chemistry and drug discovery research.",
+  },
+  {
+    name: "Gopal Chandru Senadi",
+    affiliation: "SRM Institute, India",
+    title: "Professor",
+    researchAreas: ["Organic Synthesis", "Catalysis", "Green Chemistry"],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in organic synthesis and sustainable chemical processes.",
+  },
+  {
+    name: "Alakesh Bisai",
+    affiliation: "IISER, Kolkata, India",
+    title: "Professor",
+    researchAreas: [
+      "Natural Products",
+      "Total Synthesis",
+      "Medicinal Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in natural product total synthesis.",
+  },
+  {
+    name: "Dattatraya Dethe",
+    affiliation: "IIT, Kanpur, India",
+    title: "Professor",
+    researchAreas: [
+      "Natural Products",
+      "Organic Synthesis",
+      "Methodology Development",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in natural product synthesis and synthetic methodology.",
+  },
+  {
+    name: "Mahiuddin Baidya",
+    affiliation: "IIT, Madras, India",
+    title: "Professor",
+    researchAreas: [
+      "Organocatalysis",
+      "Asymmetric Synthesis",
+      "C-H Activation",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Specialist in organocatalysis and asymmetric transformation reactions.",
+  },
+  {
+    name: "Bhisma Kumar Patel",
+    affiliation: "IIT Guwahati, India",
+    title: "Professor",
+    researchAreas: ["Organic Synthesis", "Green Chemistry", "Catalysis"],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in green chemistry and sustainable synthetic methods.",
+  },
+  {
+    name: "M. Christina White",
+    affiliation: "University of Illinois, USA",
+    title: "Professor",
+    researchAreas: ["C-H Activation", "Catalysis", "Synthetic Chemistry"],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in selective C-H functionalization and catalysis.",
+  },
+  {
+    name: "Pavel Mykhailiuk",
+    affiliation: "Enamine Ltd., Ukraine",
+    title: "Research Director",
+    researchAreas: [
+      "Medicinal Chemistry",
+      "Fluorine Chemistry",
+      "Drug Discovery",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in fluorine chemistry and medicinal chemistry applications.",
+  },
+  {
+    name: "Takato Mitsudome",
+    affiliation: "Osaka University, Japan",
+    title: "Professor",
+    researchAreas: [
+      "Heterogeneous Catalysis",
+      "Nanoparticles",
+      "Green Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Specialist in heterogeneous catalysis and nanomaterial chemistry.",
+  },
+  {
+    name: "Kuntal Manna",
+    affiliation: "IIT Delhi, India",
+    title: "Professor",
+    researchAreas: ["Materials Chemistry", "Porous Materials", "Catalysis"],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in porous materials and heterogeneous catalysis.",
+  },
+  {
+    name: "Dimpy Kalia",
+    affiliation: "IISER Bhopal, India",
+    title: "Professor",
+    researchAreas: [
+      "Chemical Biology",
+      "Bioorganic Chemistry",
+      "Drug Discovery",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in chemical biology and bioorganic chemistry.",
+  },
+  {
+    name: "Jagadeesh Rajenahally",
+    affiliation: "LIKAT, Rostock, Germany",
+    title: "Professor",
+    researchAreas: ["Catalysis", "Nitrogen Chemistry", "Sustainable Chemistry"],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in nitrogen fixation and sustainable catalytic processes.",
+  },
+  {
+    name: "Charles Gauthier",
+    affiliation: "INRS-UQAC, Canada",
+    title: "Professor",
+    researchAreas: [
+      "Carbohydrate Chemistry",
+      "Glycobiology",
+      "Chemical Biology",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Specialist in carbohydrate chemistry and glycobiological applications.",
+  },
+  {
+    name: "Amitava Das",
+    affiliation: "IISER Kolkata, India",
+    title: "Professor",
+    researchAreas: [
+      "Supramolecular Chemistry",
+      "Materials Chemistry",
+      "Sensors",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in supramolecular chemistry and chemical sensors.",
+  },
+  {
+    name: "Balaraman Ekambaram",
+    affiliation: "IISER Tirupati, India",
+    title: "Professor",
+    researchAreas: [
+      "Catalysis",
+      "Organometallic Chemistry",
+      "Sustainable Chemistry",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Leading researcher in homogeneous catalysis and sustainable chemistry.",
+  },
+  {
+    name: "Aslam Shaikh",
+    affiliation: "IIT Ropar, India",
+    title: "Professor",
+    researchAreas: [
+      "Organic Synthesis",
+      "Medicinal Chemistry",
+      "Chemical Biology",
+    ],
+    image: "/placeholder-ofa75.png",
+    bio: "Expert in organic synthesis and medicinal chemistry applications.",
+  },
+];
+
+function SpeakerCard({
+  speaker,
+  isKeynote = false,
+}: {
+  speaker: Speaker;
+  isKeynote?: boolean;
+}) {
+  return (
+    <Card
+      className={`bg-white shadow-lg hover:shadow-xl transition-all duration-300 ${
+        isKeynote ? "border-2 border-brand-primary" : ""
+      }`}
+    >
+      <CardContent className="p-6">
+        <div className="flex flex-col md:flex-row gap-4">
+          <div className="flex-shrink-0">
+            <img
+              src={speaker.image || "/placeholder.svg"}
+              alt={`${speaker.name} profile`}
+              className={`${
+                isKeynote ? "w-32 h-32" : "w-24 h-24"
+              } rounded-full object-cover border-4 border-light-accent mx-auto md:mx-0`}
+            />
+          </div>
+          <div className="flex-grow text-center md:text-left">
+            <div className="mb-2">
+              {isKeynote && (
+                <Badge className="bg-brand-primary text-white mb-2 font-roboto">
+                  Keynote Speaker
+                </Badge>
+              )}
+              <h3
+                className={`${
+                  isKeynote ? "text-xl" : "text-lg"
+                } font-sansation font-bold text-dark-primary mb-1`}
+              >
+                {speaker.name}
+              </h3>
+              <p className="text-sm font-roboto font-semibold text-[#198cc4] mb-1">
+                {speaker.title}
+              </p>
+              <p className="text-sm font-roboto text-gray-600 mb-3">
+                {speaker.affiliation}
+              </p>
+            </div>
+            <div className="mb-3">
+              <div className="flex flex-wrap gap-1 justify-center md:justify-start">
+                {speaker.researchAreas.map((area, index) => (
+                  <Badge
+                    key={index}
+                    variant="secondary"
+                    className="text-xs font-roboto bg-light-bg text-dark-primary"
+                  >
+                    {area}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+            <p className="text-sm font-roboto text-gray-700 leading-relaxed">
+              {speaker.bio}
+            </p>
+          </div>
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
+
+export default function SpeakersPage() {
+  return (
+    <div className="min-h-screen bg-white">
+      <Navigation />
+
+      {/* Hero Section */}
+      <section className="bg-gradient-to-r from-brand-primary to-[#198cc4] text-white py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 className="text-4xl md:text-5xl font-sansation font-bold mb-4">
+            Invited Speakers
+          </h1>
+          <p className="text-xl font-roboto opacity-90 max-w-3xl mx-auto">
+            Distinguished researchers and experts from around the world sharing
+            their latest discoveries
+          </p>
+        </div>
+      </section>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        {/* Invited Speakers */}
+        <section>
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">
+              Invited Speakers
+            </h2>
+            <div className="w-24 h-1 bg-brand-primary mx-auto mb-6"></div>
+            <p className="text-lg font-roboto text-gray-700 max-w-3xl mx-auto">
+              Our invited speakers represent diverse areas of chemical research
+              and will share their expertise through engaging presentations and
+              discussions.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {invitedSpeakers.map((speaker, index) => (
+              <SpeakerCard key={index} speaker={speaker} />
+            ))}
+          </div>
+        </section>
+
+        {/* Call for Speakers */}
+        <section className="mt-16 bg-light-bg p-8 rounded-lg">
+          <div className="text-center">
+            <h3 className="text-2xl font-sansation font-bold text-dark-primary mb-4">
+              Interested in Speaking at Chemspirit 2025?
+            </h3>
+            <p className="text-lg font-roboto text-gray-700 mb-6 max-w-2xl mx-auto">
+              We welcome proposals from researchers who would like to share
+              their work with the international chemistry community. Submit your
+              abstract for consideration.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <a
+                href="mailto:chemspirit2025@iith.ac.in"
+                className="bg-brand-primary text-white px-6 py-3 rounded-lg font-roboto font-semibold hover:bg-opacity-90 transition-colors"
+              >
+                Submit Abstract
+              </a>
+              <a
+                href="/registration"
+                className="bg-light-accent text-white px-6 py-3 rounded-lg font-roboto font-semibold hover:bg-opacity-90 transition-colors"
+              >
+                Register Now
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <Footer />
+    </div>
+  );
+}
