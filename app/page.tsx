@@ -18,7 +18,6 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-white">
       <Navigation />
-
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-[#35aea5] to-[#85BD58] text-white py-20 animate-fade-in">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -42,7 +41,6 @@ export default function HomePage() {
           </Button>
         </div>
       </section>
-
       {/* About the Conference */}
       <section className="py-16 bg-light-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -123,18 +121,25 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
       {/* About Department of Chemistry */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-sansation font-bold text-dark-primary mb-4">
-              Department of Chemistry
-            </h2>
+            <div className="flex items-center justify-center mb-4 space-x-8">
+              <img
+                src="/iithlogo.png"
+                width={64}
+                height={64}
+                alt="IITH Logo"
+                className="relative top-[-4px]"
+              />
+              <h2 className="text-4xl font-sansation font-bold text-dark-primary">
+                Department of Chemistry
+              </h2>
+            </div>
+            {/* spacer */}
             <div className="w-24 h-1 bg-brand-primary mx-auto mb-6"></div>
           </div>
-
-          {/* Text and Image Side by Side */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mb-12">
             <div>
               <p className="text-lg font-roboto text-gray-700 leading-relaxed mb-6">
@@ -200,7 +205,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
       {/* About IIT Hyderabad */}
       <section className="py-16 bg-light-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -352,7 +356,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
       {/* Conference Venue */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -413,7 +416,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
       {/* How to Reach */}
       <section className="py-16 bg-light-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -618,10 +620,10 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
       <ScrollToTop />
       <Footer />
-      <Analytics />exit
+      <Analytics />
+      exit
     </div>
   );
 }

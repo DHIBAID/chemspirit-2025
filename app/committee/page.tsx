@@ -6,7 +6,7 @@ interface CommitteeMember {
   name: string
   designation: string
   affiliation: string
-  image: string
+  image?: string
 }
 
 const patrons: CommitteeMember[] = [
@@ -14,13 +14,13 @@ const patrons: CommitteeMember[] = [
     name: "Prof. B.S. Murty",
     designation: "Chief Patron",
     affiliation: "Director, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
+    image: "/c1.jpeg"
   },
   {
     name: "Prof. Surendra Kumar Martha",
     designation: "Patron",
     affiliation: "HOD, Chemistry, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
+    image: "/c2.jpeg"
   },
 ]
 
@@ -29,19 +29,19 @@ const organisingCommittee: CommitteeMember[] = [
     name: "Dr. Abhijit Sau",
     designation: "Conference Chair",
     affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
+    image: "/c3.jpeg"
   },
   {
     name: "Dr. Anup Bhunia",
     designation: "Conference Co-Chair",
     affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
+    image: "/c4.jpeg"
   },
   {
     name: "Dr. Kishore Natte",
     designation: "Program Chair",
     affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
+    image: "/c5.jpeg"
   },
 ]
 
@@ -50,31 +50,26 @@ const localCommittee: CommitteeMember[] = [
     name: "Dr. Abhijit Sau",
     designation: "Member",
     affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Dr. Kishore Natte",
     designation: "Member",
     affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Dr. Anup Bhunia",
     designation: "Member",
     affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Dr. Priyadarshi Chakraborty",
     designation: "Member",
     affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Dr. Tarali Devi",
     designation: "Member",
     affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/placeholder-ofa75.png",
   },
 ]
 
@@ -83,43 +78,36 @@ const scientificAdvisory: CommitteeMember[] = [
     name: "Prof. M. Carmen Galan",
     designation: "Professor",
     affiliation: "University of Bristol, UK",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Prof. Buddhadeb Chattopadhyay",
     designation: "Professor",
     affiliation: "Indian Association for the Cultivation of Science, India",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Prof. Akkattu Biju",
     designation: "Professor",
     affiliation: "Indian Institute of Science, Bangalore, India",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Prof. Alexei V. Demchenko",
     designation: "Professor",
     affiliation: "University of Missouri–St. Louis, USA",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Prof. Debabrata Maiti",
     designation: "Professor",
     affiliation: "Indian Institute of Technology Bombay, India",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Prof. Matthias Beller",
     designation: "Professor",
     affiliation: "Leibniz Institute for Catalysis, Germany",
-    image: "/placeholder-ofa75.png",
   },
   {
     name: "Prof. Nitin Patil",
     designation: "Professor",
     affiliation: "Indian Institute of Technology Hyderabad, India",
-    image: "/placeholder-ofa75.png",
   },
 ]
 
@@ -135,11 +123,15 @@ function CommitteeSection({ title, members }: { title: string; members: Committe
           <Card key={index} className="bg-white shadow-lg hover:shadow-xl transition-shadow duration-300 w-80">
             <CardContent className="p-6 text-center">
               <div className="mb-4">
-                <img
-                  src={member.image || "/placeholder.svg"}
-                  alt={`${member.name} profile`}
-                  className="w-32 h-32 rounded-full mx-auto object-cover border-4 border-light-accent"
-                />
+                {member.image ? (
+                  <img
+                    src={member.image}
+                    alt={`${member.name} profile`}
+                    className="w-32 h-32 rounded-full mx-auto object-cover border-4 border-light-accent"
+                  />
+                ) : (
+                  <></>
+                )}
               </div>
               <h3 className="text-lg font-sansation font-bold text-dark-primary mb-2">{member.name}</h3>
               <p className="text-sm font-roboto font-semibold text-brand-primary mb-2">{member.designation}</p>
