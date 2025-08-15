@@ -24,7 +24,7 @@ const patrons: CommitteeMember[] = [
   },
 ]
 
-const organisingCommittee: CommitteeMember[] = [
+const convenor: CommitteeMember[] = [
   {
     name: "Dr. Abhijit Sau",
     designation: "Conference Chair",
@@ -45,7 +45,17 @@ const organisingCommittee: CommitteeMember[] = [
   },
 ]
 
-const localCommittee: CommitteeMember[] = [
+const organisingCommittee: CommitteeMember[] = [
+  {
+    name: "Dr. Koyel Banerjee Ghosh",
+    designation: "Member",
+    affiliation: "Department of Chemistry, IIT Hyderabad",
+  },
+  {
+    name: "Dr. Debasish Koner",
+    designation: "Member",
+    affiliation: "Department of Chemistry, IIT Hyderabad",
+  },
   {
     name: "Dr. Abhijit Sau",
     designation: "Member",
@@ -162,8 +172,8 @@ export default function CommitteePage() {
       {/* Committee Sections */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
         <CommitteeSection title="Patrons" members={patrons} />
+        <CommitteeSection title="Convenor" members={convenor} />
         <CommitteeSection title="Organising Committee" members={organisingCommittee} />
-        <CommitteeSection title="Local Committee" members={localCommittee} />
         <CommitteeSection title="Scientific Advisory Committee" members={scientificAdvisory} />
       </div>
 

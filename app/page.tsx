@@ -69,7 +69,7 @@ export default function HomePage() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="text-center p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200">
                   <div className="responsive-text-xl font-sansation font-bold text-brand-primary">
-                    200+
+                    250+
                   </div>
                   <div className="text-sm font-roboto text-gray-600">
                     Participants
@@ -77,7 +77,7 @@ export default function HomePage() {
                 </div>
                 <div className="text-center p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200">
                   <div className="responsive-text-xl font-sansation font-bold text-brand-primary">
-                    30+
+                    40+
                   </div>
                   <div className="text-sm font-roboto text-gray-600">
                     Speakers
