@@ -64,7 +64,9 @@ export default function HomePage() {
                 of chemistry. The primary objective is to offer young
                 researchers meaningful exposure to the vast and evolving field
                 of chemical synthesis through insightful lectures by
-                distinguished experts from India and abroad.
+                distinguished experts from India and abroad. This event aims to foster scientific
+                exchange and inspire innovative approaches toward recent trends in chemical research.
+
               </p>
               <div className="grid grid-cols-2 gap-4">
                 <div className="text-center p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200">
@@ -109,13 +111,13 @@ export default function HomePage() {
                   <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                   <span>Mechanistic studies in chemical science</span>
                 </li>
-                <li className="flex items-start space-x-3">
+                {/* <li className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                   <span>
                     Scientific exchange and innovative approaches in chemical
                     research
                   </span>
-                </li>
+                </li> */}
               </ul>
             </div>
           </div>
