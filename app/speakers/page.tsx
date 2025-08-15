@@ -8,7 +8,7 @@ interface Speaker {
   affiliation: string;
   title: string;
   researchAreas: string[];
-  image: string;
+  image?: string
   bio: string;
 }
 
@@ -22,7 +22,6 @@ const invitedSpeakers: Speaker[] = [
       "Chemical Biology",
       "Glycobiology",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in carbohydrate chemistry and chemical biology applications.",
   },
   {
@@ -34,7 +33,6 @@ const invitedSpeakers: Speaker[] = [
       "Glycosylation",
       "Synthetic Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in carbohydrate synthesis and glycosylation reactions.",
   },
   {
@@ -46,7 +44,6 @@ const invitedSpeakers: Speaker[] = [
       "Asymmetric Synthesis",
       "Organometallic Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in asymmetric catalysis and organometallic chemistry.",
   },
   {
@@ -54,7 +51,6 @@ const invitedSpeakers: Speaker[] = [
     affiliation: "LIKAT, Rostock, Germany",
     title: "Professor",
     researchAreas: ["Catalysis", "Green Chemistry", "Sustainable Synthesis"],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in sustainable catalysis and green chemistry.",
   },
   {
@@ -66,7 +62,6 @@ const invitedSpeakers: Speaker[] = [
       "C-H Activation",
       "Medicinal Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in C-H activation and synthetic methodology development.",
   },
   {
@@ -78,7 +73,6 @@ const invitedSpeakers: Speaker[] = [
       "N-Heterocyclic Carbenes",
       "Catalysis",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Specialist in N-heterocyclic carbene catalysis and organic synthesis.",
   },
   {
@@ -86,7 +80,6 @@ const invitedSpeakers: Speaker[] = [
     affiliation: "IIT Bombay, India",
     title: "Professor",
     researchAreas: ["C-H Activation", "Catalysis", "Synthetic Methodology"],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in C-H activation and synthetic methodology.",
   },
   {
@@ -94,7 +87,6 @@ const invitedSpeakers: Speaker[] = [
     affiliation: "Masaryk University, Czech Republic",
     title: "Professor",
     researchAreas: ["Structural Biology", "Protein Chemistry", "Glycobiology"],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in structural biology and protein-carbohydrate interactions.",
   },
   {
@@ -106,7 +98,6 @@ const invitedSpeakers: Speaker[] = [
       "Asymmetric Synthesis",
       "Methodology Development",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in organocatalysis and asymmetric synthesis.",
   },
   {
@@ -118,7 +109,6 @@ const invitedSpeakers: Speaker[] = [
       "Materials Chemistry",
       "Sustainable Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in heterogeneous catalysis and sustainable chemistry.",
   },
   {
@@ -130,7 +120,6 @@ const invitedSpeakers: Speaker[] = [
       "Natural Products",
       "Medicinal Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Specialist in natural product synthesis and medicinal chemistry.",
   },
   {
@@ -142,7 +131,6 @@ const invitedSpeakers: Speaker[] = [
       "Chemical Biology",
       "Nucleic Acids",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in supramolecular chemistry and nucleic acid interactions.",
   },
   {
@@ -154,7 +142,6 @@ const invitedSpeakers: Speaker[] = [
       "Asymmetric Synthesis",
       "Green Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in organocatalysis and green synthetic methods.",
   },
   {
@@ -166,7 +153,6 @@ const invitedSpeakers: Speaker[] = [
       "Oxidation Chemistry",
       "Industrial Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in heterogeneous catalysis and industrial chemical processes.",
   },
   {
@@ -178,7 +164,6 @@ const invitedSpeakers: Speaker[] = [
       "Catalysis",
       "Reaction Mechanisms",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in computational chemistry and catalytic mechanisms.",
   },
   {
@@ -190,7 +175,6 @@ const invitedSpeakers: Speaker[] = [
       "Methodology Development",
       "Natural Products",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in synthetic methodology and natural product chemistry.",
   },
   {
@@ -202,7 +186,6 @@ const invitedSpeakers: Speaker[] = [
       "Drug Discovery",
       "Chemical Biology",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Specialist in medicinal chemistry and drug discovery research.",
   },
   {
@@ -210,7 +193,6 @@ const invitedSpeakers: Speaker[] = [
     affiliation: "SRM Institute, India",
     title: "Professor",
     researchAreas: ["Organic Synthesis", "Catalysis", "Green Chemistry"],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in organic synthesis and sustainable chemical processes.",
   },
   {
@@ -222,7 +204,6 @@ const invitedSpeakers: Speaker[] = [
       "Total Synthesis",
       "Medicinal Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in natural product total synthesis.",
   },
   {
@@ -234,7 +215,6 @@ const invitedSpeakers: Speaker[] = [
       "Organic Synthesis",
       "Methodology Development",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in natural product synthesis and synthetic methodology.",
   },
   {
@@ -246,7 +226,6 @@ const invitedSpeakers: Speaker[] = [
       "Asymmetric Synthesis",
       "C-H Activation",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Specialist in organocatalysis and asymmetric transformation reactions.",
   },
   {
@@ -254,7 +233,6 @@ const invitedSpeakers: Speaker[] = [
     affiliation: "IIT Guwahati, India",
     title: "Professor",
     researchAreas: ["Organic Synthesis", "Green Chemistry", "Catalysis"],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in green chemistry and sustainable synthetic methods.",
   },
   {
@@ -262,7 +240,6 @@ const invitedSpeakers: Speaker[] = [
     affiliation: "University of Illinois, USA",
     title: "Professor",
     researchAreas: ["C-H Activation", "Catalysis", "Synthetic Chemistry"],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in selective C-H functionalization and catalysis.",
   },
   {
@@ -274,7 +251,6 @@ const invitedSpeakers: Speaker[] = [
       "Fluorine Chemistry",
       "Drug Discovery",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in fluorine chemistry and medicinal chemistry applications.",
   },
   {
@@ -286,7 +262,6 @@ const invitedSpeakers: Speaker[] = [
       "Nanoparticles",
       "Green Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Specialist in heterogeneous catalysis and nanomaterial chemistry.",
   },
   {
@@ -294,7 +269,6 @@ const invitedSpeakers: Speaker[] = [
     affiliation: "IIT Delhi, India",
     title: "Professor",
     researchAreas: ["Materials Chemistry", "Porous Materials", "Catalysis"],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in porous materials and heterogeneous catalysis.",
   },
   {
@@ -306,7 +280,6 @@ const invitedSpeakers: Speaker[] = [
       "Bioorganic Chemistry",
       "Drug Discovery",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in chemical biology and bioorganic chemistry.",
   },
   {
@@ -314,7 +287,6 @@ const invitedSpeakers: Speaker[] = [
     affiliation: "LIKAT, Rostock, Germany",
     title: "Professor",
     researchAreas: ["Catalysis", "Nitrogen Chemistry", "Sustainable Chemistry"],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in nitrogen fixation and sustainable catalytic processes.",
   },
   {
@@ -326,7 +298,6 @@ const invitedSpeakers: Speaker[] = [
       "Glycobiology",
       "Chemical Biology",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Specialist in carbohydrate chemistry and glycobiological applications.",
   },
   {
@@ -338,7 +309,6 @@ const invitedSpeakers: Speaker[] = [
       "Materials Chemistry",
       "Sensors",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in supramolecular chemistry and chemical sensors.",
   },
   {
@@ -350,7 +320,6 @@ const invitedSpeakers: Speaker[] = [
       "Organometallic Chemistry",
       "Sustainable Chemistry",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Leading researcher in homogeneous catalysis and sustainable chemistry.",
   },
   {
@@ -362,10 +331,15 @@ const invitedSpeakers: Speaker[] = [
       "Medicinal Chemistry",
       "Chemical Biology",
     ],
-    image: "/placeholder-ofa75.png",
     bio: "Expert in organic synthesis and medicinal chemistry applications.",
   },
 ];
+
+let i = 1;
+invitedSpeakers.forEach(speaker => {
+  speaker.image = `/s${i}.jpeg`;
+  i += 1;
+});
 
 function SpeakerCard({
   speaker,
@@ -384,11 +358,11 @@ function SpeakerCard({
         <div className="flex flex-col md:flex-row gap-4">
           <div className="flex-shrink-0">
             <img
-              src={speaker.image || "/placeholder.svg"}
               alt={`${speaker.name} profile`}
               className={`${
                 isKeynote ? "w-32 h-32" : "w-24 h-24"
               } rounded-full object-cover border-4 border-light-accent mx-auto md:mx-0`}
+              src={speaker.image}
             />
           </div>
           <div className="flex-grow text-center md:text-left">

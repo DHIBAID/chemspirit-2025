@@ -621,7 +621,7 @@ export default function HomePage() {
 
       <ScrollToTop />
       <Footer />
-      <Analytics />
+      <Analytics />exit
     </div>
   );
 }
