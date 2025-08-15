@@ -1,12 +1,12 @@
-import Navigation from "@/components/navigation"
-import Footer from "@/components/footer"
-import { Card, CardContent } from "@/components/ui/card"
+import Navigation from "@/components/navigation";
+import Footer from "@/components/footer";
+import { Card, CardContent } from "@/components/ui/card";
 
 interface CommitteeMember {
-  name: string
-  designation: string
-  affiliation: string
-  image?: string
+  name: string;
+  designation: string;
+  affiliation: string;
+  image?: string;
 }
 
 const patrons: CommitteeMember[] = [
@@ -14,36 +14,36 @@ const patrons: CommitteeMember[] = [
     name: "Prof. B.S. Murty",
     designation: "Chief Patron",
     affiliation: "Director, IIT Hyderabad",
-    image: "/c1.jpeg"
+    image: "/c1.jpeg",
   },
   {
     name: "Prof. Surendra Kumar Martha",
     designation: "Patron",
     affiliation: "HOD, Chemistry, IIT Hyderabad",
-    image: "/c2.jpeg"
+    image: "/c2.jpeg",
   },
-]
+];
 
 const convenor: CommitteeMember[] = [
   {
     name: "Dr. Abhijit Sau",
-    designation: "Conference Chair",
-    affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/c3.jpeg"
+    designation: "Department of Chemistry",
+    affiliation: "IIT Hyderabad",
+    image: "/c3.jpeg",
   },
   {
     name: "Dr. Anup Bhunia",
-    designation: "Conference Co-Chair",
-    affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/c4.jpeg"
+    designation: "Department of Chemistry",
+    affiliation: "IIT Hyderabad",
+    image: "/c4.jpeg",
   },
   {
     name: "Dr. Kishore Natte",
-    designation: "Program Chair",
-    affiliation: "Department of Chemistry, IIT Hyderabad",
-    image: "/c5.jpeg"
+    designation: "Department of Chemistry",
+    affiliation: "IIT Hyderabad",
+    image: "/c5.jpeg",
   },
-]
+];
 
 const organisingCommittee: CommitteeMember[] = [
   {
@@ -81,7 +81,7 @@ const organisingCommittee: CommitteeMember[] = [
     designation: "Member",
     affiliation: "Department of Chemistry, IIT Hyderabad",
   },
-]
+];
 
 const scientificAdvisory: CommitteeMember[] = [
   {
@@ -119,18 +119,29 @@ const scientificAdvisory: CommitteeMember[] = [
     designation: "Professor",
     affiliation: "Indian Institute of Technology Hyderabad, India",
   },
-]
+];
 
-function CommitteeSection({ title, members }: { title: string; members: CommitteeMember[] }) {
+function CommitteeSection({
+  title,
+  members,
+}: {
+  title: string;
+  members: CommitteeMember[];
+}) {
   return (
     <section className="mb-16">
       <div className="text-center mb-8">
-        <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">{title}</h2>
+        <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">
+          {title}
+        </h2>
         <div className="w-24 h-1 bg-brand-primary mx-auto"></div>
       </div>
       <div className="flex flex-wrap justify-center gap-6">
         {members.map((member, index) => (
-          <Card key={index} className="bg-white shadow-lg hover:shadow-xl transition-shadow duration-300 w-80">
+          <Card
+            key={index}
+            className="bg-white shadow-lg hover:shadow-xl transition-shadow duration-300 w-80"
+          >
             <CardContent className="p-6 text-center">
               <div className="mb-4">
                 {member.image ? (
@@ -143,15 +154,21 @@ function CommitteeSection({ title, members }: { title: string; members: Committe
                   <></>
                 )}
               </div>
-              <h3 className="text-lg font-sansation font-bold text-dark-primary mb-2">{member.name}</h3>
-              <p className="text-sm font-roboto font-semibold text-brand-primary mb-2">{member.designation}</p>
-              <p className="text-sm font-roboto text-gray-600 leading-relaxed">{member.affiliation}</p>
+              <h3 className="text-lg font-sansation font-bold text-dark-primary mb-2">
+                {member.name}
+              </h3>
+              <p className="text-sm font-roboto font-semibold text-brand-primary mb-2">
+                {member.designation}
+              </p>
+              <p className="text-sm font-roboto text-gray-600 leading-relaxed">
+                {member.affiliation}
+              </p>
             </CardContent>
           </Card>
         ))}
       </div>
     </section>
-  )
+  );
 }
 
 export default function CommitteePage() {
@@ -162,7 +179,9 @@ export default function CommitteePage() {
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-dark-primary to-[#198cc4] text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-5xl font-sansation font-bold mb-4">Committee Members</h1>
+          <h1 className="text-4xl md:text-5xl font-sansation font-bold mb-4">
+            Committee Members
+          </h1>
           <p className="text-xl font-roboto opacity-90 max-w-3xl mx-auto">
             Meet the dedicated team behind Chemspirit 2025
           </p>
@@ -173,11 +192,17 @@ export default function CommitteePage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
         <CommitteeSection title="Patrons" members={patrons} />
         <CommitteeSection title="Convenor" members={convenor} />
-        <CommitteeSection title="Organising Committee" members={organisingCommittee} />
-        <CommitteeSection title="Scientific Advisory Committee" members={scientificAdvisory} />
+        <CommitteeSection
+          title="Organising Committee"
+          members={organisingCommittee}
+        />
+        <CommitteeSection
+          title="Scientific Advisory Committee"
+          members={scientificAdvisory}
+        />
       </div>
 
       <Footer />
     </div>
-  )
+  );
 }
