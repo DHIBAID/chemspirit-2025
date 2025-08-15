@@ -1,6 +1,7 @@
 import type React from "react";
 import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const roboto = Roboto({
@@ -67,7 +68,22 @@ export default function RootLayout({
         />
         <meta name="theme-color" content="#85bd58" />
       </head>
-      <body className="font-roboto antialiased">{children}</body>
+      <body className="font-roboto antialiased">
+        {/* Google Analytics */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-V5EFND5SFJ"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-V5EFND5SFJ');
+          `}
+        </Script>
+        {children}
+      </body>
     </html>
   );
 }
