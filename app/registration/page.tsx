@@ -224,18 +224,31 @@ export default function RegistrationPage() {
                   </span>
                 </div>
                 <h3 className="text-lg font-sansation font-bold text-dark-primary mb-2">
+                  Make Payment
+                </h3>
+                <p className="font-roboto text-gray-700">
+                  Pay the registration fee through secure online payment. <br />
+                  <span className="block h-2"></span>
                   <a
                     href="https://payments.billdesk.com/bdcollect/bd/iitof/17682"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-brand-primary transition-colors underline inline-flex items-center gap-1"
                   >
-                    Make Payment
+                    Indian participant payment link
                     <Link className="w-4 h-4 text-brand-primary" />
                   </a>
-                </h3>
-                <p className="font-roboto text-gray-700">
-                  Pay the registration fee through secure online payment
+                  <br />
+                  <span className="block h-1"></span>
+                  <a
+                    href="https://payments.iith.ac.in/chemspirit25"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-brand-primary transition-colors underline inline-flex items-center gap-1"
+                  >
+                    Foreign participant payment link
+                    <Link className="w-4 h-4 text-brand-primary" />
+                  </a>
                 </p>
               </div>
               <div className="text-center">
