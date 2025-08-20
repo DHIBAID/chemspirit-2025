@@ -129,7 +129,7 @@ export default function HomePage() {
           <div className="text-center mb-12">
             <div className="flex items-center justify-center mb-4 space-x-8">
               <img
-                src="/iithlogo.png"
+                src="/iithlogo.webp"
                 width={64}
                 height={64}
                 alt="IITH Logo"
@@ -165,7 +165,7 @@ export default function HomePage() {
             </div>
             <div>
               <img
-                src="/chemistrydept.png"
+                src="/chemistrydept.webp"
                 alt="Department of Chemistry"
                 className="w-full h-80 object-cover rounded-lg shadow-lg"
               />
@@ -258,7 +258,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
             <div className="lg:order-1">
               <img
-                src="/campus1.png"
+                src="/campus1.webp"
                 alt="IIT Hyderabad Campus"
                 className="w-full h-80 object-cover rounded-lg shadow-lg object-[1%_25%]"
               />
@@ -296,7 +296,7 @@ export default function HomePage() {
             </div>
             <div>
               <img
-                src="/campus2.png"
+                src="/campus2.webp"
                 alt="IIT Hyderabad Architecture"
                 className="w-full h-80 object-cover rounded-lg shadow-lg"
               />
@@ -307,7 +307,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="lg:order-1">
               <img
-                src="/campus3.png"
+                src="/campus3.webp"
                 alt="IIT Hyderabad Facilities"
                 className="w-full h-80 object-cover rounded-lg shadow-lg"
               />
@@ -625,7 +625,6 @@ export default function HomePage() {
       <ScrollToTop />
       <Footer />
       <Analytics />
-      exit
     </div>
   );
 }
