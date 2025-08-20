@@ -2,6 +2,7 @@ import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import Image from "next/image";
 
 interface Speaker {
   name: string;
@@ -359,7 +360,7 @@ const invitedSpeakers: Speaker[] = [
 
 let i = 1;
 invitedSpeakers.forEach((speaker) => {
-  speaker.image = `/s${i}.jpeg`;
+  speaker.image = `/s${i}.webp`;
   i += 1;
 });
 
@@ -379,12 +380,16 @@ function SpeakerCard({
       <CardContent className="p-6">
         <div className="flex flex-col md:flex-row gap-4">
           <div className="flex-shrink-0">
-            <img
+            <Image
               alt={`${speaker.name} profile`}
               className={`${
                 isKeynote ? "w-32 h-32" : "w-24 h-24"
               } rounded-full object-cover border-4 border-light-accent mx-auto md:mx-0`}
-              src={speaker.image}
+              src={speaker.image || '/s1.webp'}
+              width={isKeynote ? 128 : 96}
+              height={isKeynote ? 128 : 96}
+              priority={false}
+              loading="lazy"
             />
           </div>
           <div className="flex-grow text-center md:text-left">
