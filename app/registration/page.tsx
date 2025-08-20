@@ -25,7 +25,7 @@ export default function RegistrationPage() {
             Registration
           </h1>
           <p className="text-xl font-roboto opacity-90 max-w-3xl mx-auto">
-            Join us at Chemspirit 2025 - Register now to secure your place
+            Join us at ChemSpirit 2025 - Register now to secure your place
           </p>
         </div>
       </section>

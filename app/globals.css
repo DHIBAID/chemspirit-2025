@@ -1,9 +1,9 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-/* Updated color palette for Chemspirit 2025 branding */
+/* Updated color palette for ChemSpirit 2025 branding */
 :root {
-  /* Chemspirit 2025 Color Palette */
+  /* ChemSpirit 2025 Color Palette */
   --light-bg: #f8f8f8;
   --light-accent: #35aea5;
   --brand-primary: #85bd58;
@@ -138,7 +138,7 @@
   }
 }
 
-/* Added custom utility classes for Chemspirit branding */
+/* Added custom utility classes for ChemSpirit branding */
 @layer utilities {
   .font-sansation {
     font-family: var(--font-sansation);

@@ -8,7 +8,7 @@ interface Speaker {
   affiliation: string;
   title: string;
   researchAreas: string[];
-  image?: string
+  image?: string;
   bio: string;
 }
 
@@ -50,8 +50,8 @@ const invitedSpeakers: Speaker[] = [
     name: "Matthias Beller",
     affiliation: "LIKAT, Rostock, Germany",
     title: "Professor",
-    researchAreas: ["Catalysis", "Green Chemistry", "Sustainable Synthesis"],
-    bio: "Leading researcher in sustainable catalysis and green chemistry.",
+    researchAreas: ["Catalysis", "Energy", "Sustainable Synthesis"],
+    bio: "Leading researcher in homogeneous and heterogeneous catalysis for the sustainable synthesis and energy technologies.",
   },
   {
     name: "Buddhadeb Chattopadhyay",
@@ -109,7 +109,7 @@ const invitedSpeakers: Speaker[] = [
       "Materials Chemistry",
       "Sustainable Chemistry",
     ],
-    bio: "Expert in heterogeneous catalysis and sustainable chemistry.",
+    bio: "Leading researcher in Heterogeneous Catalytic Processes and sustainable catalytic reactions.",
   },
   {
     name: "Charles Loh",
@@ -245,7 +245,7 @@ const invitedSpeakers: Speaker[] = [
   {
     name: "Pavel Mykhailiuk",
     affiliation: "Enamine Ltd., Ukraine",
-    title: "Research Director",
+    title: "Professor",
     researchAreas: [
       "Medicinal Chemistry",
       "Fluorine Chemistry",
@@ -333,10 +333,32 @@ const invitedSpeakers: Speaker[] = [
     ],
     bio: "Expert in organic synthesis and medicinal chemistry applications.",
   },
+  {
+    name: "Srikrishna Bera",
+    affiliation: "IIT Tirupati, India",
+    title: "Professor",
+    researchAreas: [
+      "Synthetic Methodologies",
+      "Molecular Editing",
+      "Medicinal Chemistry",
+    ],
+    bio: "Expert in cross-coupling reactions, radical-mediated methodologies, and molecular editing strategies for complex molecule synthesis.",
+  },  {
+    name: "Pankaj Chauhan",
+    affiliation: "IIT Jammu, India",
+    title: "Professor",
+    researchAreas: [
+      "Organocatalysis",
+      "Electrocatalysis",
+      "Photocatalysis",
+      "Cooperative catalysis"
+    ],
+    bio: "Expert in organocatalysis, electrocatalysis, photocatalysis, and cooperative catalysis.",
+  },
 ];
 
 let i = 1;
-invitedSpeakers.forEach(speaker => {
+invitedSpeakers.forEach((speaker) => {
   speaker.image = `/s${i}.jpeg`;
   i += 1;
 });
@@ -452,7 +474,7 @@ export default function SpeakersPage() {
         <section className="mt-16 bg-light-bg p-8 rounded-lg">
           <div className="text-center">
             <h3 className="text-2xl font-sansation font-bold text-dark-primary mb-4">
-              Interested in Speaking at Chemspirit 2025?
+              Interested in Speaking at ChemSpirit 2025?
             </h3>
             <p className="text-lg font-roboto text-gray-700 mb-6 max-w-2xl mx-auto">
               We welcome proposals from researchers who would like to share

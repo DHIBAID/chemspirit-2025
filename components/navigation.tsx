@@ -40,14 +40,14 @@ export default function Navigation() {
           <Link href="/" className="flex items-center space-x-3 group">
             <Image
               src="/logo.png"
-              alt="Chemspirit 2025 Logo"
+              alt="ChemSpirit 2025 Logo"
               width={125}
               height={40}
               className="group-hover:scale-105 transition-transform duration-200"
             />
             {/* <div className="flex items-center space-x-2">
               <div className="text-2xl font-sansation font-bold text-brand-primary group-hover:scale-105 transition-transform duration-200">
-                Chemspirit
+                ChemSpirit
               </div>
               <div className="text-xl font-roboto text-white">2025</div>
             </div> */}

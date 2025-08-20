@@ -183,7 +183,7 @@ export default function CommitteePage() {
             Committee Members
           </h1>
           <p className="text-xl font-roboto opacity-90 max-w-3xl mx-auto">
-            Meet the dedicated team behind Chemspirit 2025
+            Meet the dedicated team behind ChemSpirit 2025
           </p>
         </div>
       </section>
