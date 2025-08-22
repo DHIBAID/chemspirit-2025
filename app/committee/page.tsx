@@ -92,7 +92,7 @@ const scientificAdvisory: CommitteeMember[] = [
   {
     name: "Prof. Buddhadeb Chattopadhyay",
     designation: "Professor",
-    affiliation: "Indian Association for the Cultivation of Science, India",
+    affiliation: "Indian Institutes of Science Education and Research Pune, India",
   },
   {
     name: "Prof. Akkattu Biju",
