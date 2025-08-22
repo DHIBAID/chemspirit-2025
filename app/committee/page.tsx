@@ -14,13 +14,13 @@ const patrons: CommitteeMember[] = [
     name: "Prof. B.S. Murty",
     designation: "Chief Patron",
     affiliation: "Director, IIT Hyderabad",
-    image: "/c1.jpeg",
+    image: "/c1.webp",
   },
   {
     name: "Prof. Surendra Kumar Martha",
     designation: "Patron",
     affiliation: "HOD, Chemistry, IIT Hyderabad",
-    image: "/c2.jpeg",
+    image: "/c2.webp",
   },
 ];
 
@@ -29,19 +29,19 @@ const convenor: CommitteeMember[] = [
     name: "Dr. Abhijit Sau",
     designation: "Department of Chemistry",
     affiliation: "IIT Hyderabad",
-    image: "/c3.jpeg",
+    image: "/c3.webp",
   },
   {
     name: "Dr. Anup Bhunia",
     designation: "Department of Chemistry",
     affiliation: "IIT Hyderabad",
-    image: "/c4.jpeg",
+    image: "/c4.webp",
   },
   {
     name: "Dr. Kishore Natte",
     designation: "Department of Chemistry",
     affiliation: "IIT Hyderabad",
-    image: "/c5.jpeg",
+    image: "/c5.webp",
   },
 ];
 
