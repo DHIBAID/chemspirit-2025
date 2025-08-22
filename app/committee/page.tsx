@@ -81,6 +81,11 @@ const organisingCommittee: CommitteeMember[] = [
     designation: "Member",
     affiliation: "Department of Chemistry, IIT Hyderabad",
   },
+  {
+    name: "C Malla Reddy",
+    designation: "Member",
+    affiliation: "Department of Chemistry, IIT Hyderabad",
+  },
 ];
 
 const scientificAdvisory: CommitteeMember[] = [
