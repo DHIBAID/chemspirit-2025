@@ -52,7 +52,7 @@ const organisingCommittee: CommitteeMember[] = [
     affiliation: "Department of Chemistry, IIT Hyderabad",
   },
   {
-    name: "Dr. Krishna Gavvala"
+    name: "Dr. Krishna Gavvala",
     designation: "Member",
     affiliation: "Department of Chemistry, IIT Hyderabad",
   },
