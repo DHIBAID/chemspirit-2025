@@ -41,6 +41,7 @@ export default function RegistrationPage() {
             industry persons.
           </p>
           <p className="text-lg font-roboto font-bold">
+	    All participants must complete the registration process. <br />
             Last Date for Registration and Abstract Submission: October 17, 2025
           </p>
         </div>
