@@ -47,7 +47,7 @@ const convenor: CommitteeMember[] = [
 
 const organisingCommittee: CommitteeMember[] = [
   {
-    name: "Dr. C Malla Reddy",
+    name: "Prof. C Malla Reddy",
     designation: "Member",
     affiliation: "Department of Chemistry, IIT Hyderabad",
   },
