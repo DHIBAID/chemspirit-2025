@@ -127,7 +127,7 @@ const scientificAdvisory: CommitteeMember[] = [
   {
     name: "Prof. Nitin Patil",
     designation: "Professor",
-    affiliation: "Indian Institute of Technology Hyderabad, India",
+    affiliation: "Indian Institute of Science and Research Bhopal, India",
   },
 ];
 

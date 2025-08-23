@@ -344,7 +344,8 @@ const invitedSpeakers: Speaker[] = [
       "Medicinal Chemistry",
     ],
     bio: "Expert in cross-coupling reactions, radical-mediated methodologies, and molecular editing strategies for complex molecule synthesis.",
-  },  {
+  },
+  {
     name: "Pankaj Chauhan",
     affiliation: "IIT Jammu, India",
     title: "Professor",
@@ -352,11 +353,33 @@ const invitedSpeakers: Speaker[] = [
       "Organocatalysis",
       "Electrocatalysis",
       "Photocatalysis",
-      "Cooperative catalysis"
+      "Cooperative catalysis",
     ],
     bio: "Expert in organocatalysis, electrocatalysis, photocatalysis, and cooperative catalysis.",
   },
-];
+  {
+    name: "Dr. Basker Sundararaju",
+    affiliation: "Indian Institiute of Technology Kanpur, India",
+    title: "Professor",
+    researchAreas: [
+      "Organic Synthesis",
+      "Ligand Design",
+      "Bond Functionalization",
+    ],
+    bio: "Expert in organic synthesis, ligand design and C-C or C-H bond functionalization.",
+  },
+  {
+    name: "Dr. Basudev Sahoo",
+    affiliation: "Indian Institute of Science and Research Thiruvananthapuram, India",
+    title: "Professor",
+    researchAreas: [
+      "Sustainable Synthesis",
+      "Sustainable Catalysis",
+    ],
+    bio: "Expert in sustainable organic synthesis and catalysis.",
+  },
+ 
+ ];
 
 let i = 1;
 invitedSpeakers.forEach((speaker) => {
@@ -385,7 +408,7 @@ function SpeakerCard({
               className={`${
                 isKeynote ? "w-32 h-32" : "w-24 h-24"
               } rounded-full object-cover border-4 border-light-accent mx-auto md:mx-0`}
-              src={speaker.image || '/s1.webp'}
+              src={speaker.image || "/s1.webp"}
               width={isKeynote ? 128 : 96}
               height={isKeynote ? 128 : 96}
               priority={false}
