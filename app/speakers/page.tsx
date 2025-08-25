@@ -358,7 +358,7 @@ const invitedSpeakers: Speaker[] = [
     bio: "Expert in organocatalysis, electrocatalysis, photocatalysis, and cooperative catalysis.",
   },
   {
-    name: "Dr. Basker Sundararaju",
+    name: "Basker Sundararaju",
     affiliation: "Indian Institiute of Technology Kanpur, India",
     title: "Professor",
     researchAreas: [
@@ -369,7 +369,7 @@ const invitedSpeakers: Speaker[] = [
     bio: "Expert in organic synthesis, ligand design and C-C or C-H bond functionalization.",
   },
   {
-    name: "Dr. Basudev Sahoo",
+    name: "Basudev Sahoo",
     affiliation: "Indian Institute of Science and Research Thiruvananthapuram, India",
     title: "Professor",
     researchAreas: [
