@@ -378,6 +378,17 @@ const invitedSpeakers: Speaker[] = [
     ],
     bio: "Expert in sustainable organic synthesis and catalysis.",
   },
+  {
+    name: "Dr. Pazhamalai Anbarasan",
+    affiliation: "Indian Institute of Technology Madras, India",
+    title: "Professor",
+    researchAreas: [
+      "Organometallic Catalysis",
+      "Targeted Synthesis",
+      "Synergistic Catalysis",
+    ],
+    bio: "Expert in organometallic and synergistic catalysis and targeted synthesis.",
+  },
  
  ];
 
