@@ -379,7 +379,7 @@ const invitedSpeakers: Speaker[] = [
     bio: "Expert in sustainable organic synthesis and catalysis.",
   },
   {
-    name: "Dr. Pazhamalai Anbarasan",
+    name: "Pazhamalai Anbarasan",
     affiliation: "Indian Institute of Technology Madras, India",
     title: "Professor",
     researchAreas: [
@@ -388,6 +388,16 @@ const invitedSpeakers: Speaker[] = [
       "Synergistic Catalysis",
     ],
     bio: "Expert in organometallic and synergistic catalysis and targeted synthesis.",
+  },
+  {
+    name: "Dongari Yadagiri",
+    affiliation: "Indian Institute of Technology Roorkee, India",
+    title: "Professor",
+    researchAreas: [
+      "Organic Synthesis",
+      "Biological Synthesis",
+    ],
+    bio: "Expert in organic and biological synthesis.",
   },
  
  ];
