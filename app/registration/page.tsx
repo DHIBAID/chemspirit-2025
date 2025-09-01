@@ -52,7 +52,7 @@ export default function RegistrationPage() {
             <h2 className="text-3xl font-sansation font-bold text-dark-primary">
               Registration Categories
             </h2>
-            <p className="mb-4">*All costs are exclusive of taxes.</p>
+            <p className="mb-4">*All costs are exclusive of GST.</p>
             <div className="w-24 h-1 bg-brand-primary mx-auto mb-6"></div>
           </div>
           <div className="flex flex-wrap justify-center gap-6">
