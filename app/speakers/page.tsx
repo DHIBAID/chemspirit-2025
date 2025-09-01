@@ -359,7 +359,7 @@ const invitedSpeakers: Speaker[] = [
   },
   {
     name: "Basker Sundararaju",
-    affiliation: "Indian Institiute of Technology Kanpur, India",
+    affiliation: "IIT Kanpur, India",
     title: "Professor",
     researchAreas: [
       "Organic Synthesis",
@@ -370,17 +370,15 @@ const invitedSpeakers: Speaker[] = [
   },
   {
     name: "Basudev Sahoo",
-    affiliation: "Indian Institute of Science and Research Thiruvananthapuram, India",
+    affiliation:
+      "IISER Thiruvananthapuram, India",
     title: "Professor",
-    researchAreas: [
-      "Sustainable Synthesis",
-      "Sustainable Catalysis",
-    ],
+    researchAreas: ["Sustainable Synthesis", "Sustainable Catalysis"],
     bio: "Expert in sustainable organic synthesis and catalysis.",
   },
   {
     name: "Pazhamalai Anbarasan",
-    affiliation: "Indian Institute of Technology Madras, India",
+    affiliation: "IIT Madras, India",
     title: "Professor",
     researchAreas: [
       "Organometallic Catalysis",
@@ -391,16 +389,40 @@ const invitedSpeakers: Speaker[] = [
   },
   {
     name: "Dongari Yadagiri",
-    affiliation: "Indian Institute of Technology Roorkee, India",
+    affiliation: "IIT Roorkee, India",
     title: "Professor",
-    researchAreas: [
-      "Organic Synthesis",
-      "Biological Synthesis",
-    ],
+    researchAreas: ["Organic Synthesis", "Biological Synthesis"],
     bio: "Expert in organic and biological synthesis.",
   },
- 
- ];
+  {
+    name: "Lisa Roy",
+    affiliation: "IIT Kharagpur, India",
+    title: "Professor",
+    researchAreas: ["Metalloenzymes", "Organic catalysts", "MOF/COF catalysts"],
+    bio: "Expert in metalloenzymes, organic catalysts, and MOF/COF catalysts.",
+  },
+  {
+    name: "Rajarshi Samanta",
+    affiliation: "IIT Kharagpur, India",
+    title: "Professor",
+    researchAreas: [
+      "Transition Metal Catalysts",
+      "Bioactive Synthesis",
+      "Heterocyclic Chemistry",
+    ],
+    bio: "Expert in transition metal catalysis and bioactive molecule synthesis.",
+  },
+  {
+    name: "Rajarshi Samanta",
+    affiliation: "IISER Berhampur, India",
+    title: "Professor",
+    researchAreas: [
+      "Enantioselective Catalysis",
+      "Asymmetric Catalysis",
+    ],
+    bio: "Expert in enantioselective and asymmetric catalysis, and using them to provide practical solutions.",
+  }
+];
 
 let i = 1;
 invitedSpeakers.forEach((speaker) => {
