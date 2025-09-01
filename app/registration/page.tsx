@@ -41,7 +41,7 @@ export default function RegistrationPage() {
             industry persons.
           </p>
           <p className="text-lg font-roboto font-bold">
-	    All participants must complete the registration process. <br />
+            All participants must complete the registration process. <br />
             Last Date for Registration and Abstract Submission: October 17, 2025
           </p>
         </div>
@@ -49,9 +49,10 @@ export default function RegistrationPage() {
         {/* Registration Categories */}
         <section className="mb-16">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">
+            <h2 className="text-3xl font-sansation font-bold text-dark-primary">
               Registration Categories
             </h2>
+            <p className="mb-4">*All costs are exclusive of taxes.</p>
             <div className="w-24 h-1 bg-brand-primary mx-auto mb-6"></div>
           </div>
           <div className="flex flex-wrap justify-center gap-6">

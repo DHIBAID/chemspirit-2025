@@ -266,6 +266,32 @@ const invitedSpeakers: Speaker[] = [
     bio: "Specialist in heterogeneous catalysis and nanomaterial chemistry.",
   },
   {
+    name: "Basudev Sahoo",
+    affiliation:
+      "Indian Institute of Science and Research Thiruvananthapuram, India",
+    title: "Professor",
+    researchAreas: ["Sustainable Synthesis", "Sustainable Catalysis"],
+    bio: "Expert in sustainable organic synthesis and catalysis.",
+  },
+  {
+    name: "Pazhamalai Anbarasan",
+    affiliation: "Indian Institute of Technology Madras, India",
+    title: "Professor",
+    researchAreas: [
+      "Organometallic Catalysis",
+      "Targeted Synthesis",
+      "Synergistic Catalysis",
+    ],
+    bio: "Expert in organometallic and synergistic catalysis and targeted synthesis.",
+  },
+  {
+    name: "Dongari Yadagiri",
+    affiliation: "Indian Institute of Technology Roorkee, India",
+    title: "Professor",
+    researchAreas: ["Organic Synthesis", "Biological Synthesis"],
+    bio: "Expert in organic and biological synthesis.",
+  },
+  {
     name: "Kuntal Manna",
     affiliation: "IIT Delhi, India",
     title: "Professor",
@@ -368,39 +394,7 @@ const invitedSpeakers: Speaker[] = [
     ],
     bio: "Expert in organic synthesis, ligand design and C-C or C-H bond functionalization.",
   },
-  {
-    name: "Basudev Sahoo",
-    affiliation: "Indian Institute of Science and Research Thiruvananthapuram, India",
-    title: "Professor",
-    researchAreas: [
-      "Sustainable Synthesis",
-      "Sustainable Catalysis",
-    ],
-    bio: "Expert in sustainable organic synthesis and catalysis.",
-  },
-  {
-    name: "Pazhamalai Anbarasan",
-    affiliation: "Indian Institute of Technology Madras, India",
-    title: "Professor",
-    researchAreas: [
-      "Organometallic Catalysis",
-      "Targeted Synthesis",
-      "Synergistic Catalysis",
-    ],
-    bio: "Expert in organometallic and synergistic catalysis and targeted synthesis.",
-  },
-  {
-    name: "Dongari Yadagiri",
-    affiliation: "Indian Institute of Technology Roorkee, India",
-    title: "Professor",
-    researchAreas: [
-      "Organic Synthesis",
-      "Biological Synthesis",
-    ],
-    bio: "Expert in organic and biological synthesis.",
-  },
- 
- ];
+];
 
 let i = 1;
 invitedSpeakers.forEach((speaker) => {
