@@ -413,7 +413,7 @@ const invitedSpeakers: Speaker[] = [
     bio: "Expert in transition metal catalysis and bioactive molecule synthesis.",
   },
   {
-    name: "Rajarshi Samanta",
+    name: "Shikha Gandhi",
     affiliation: "IISER Berhampur, India",
     title: "Professor",
     researchAreas: [
