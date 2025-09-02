@@ -302,6 +302,18 @@ const invitedSpeakers: Speaker[] = [
     bio: "Specialist in carbohydrate chemistry and glycobiological applications.",
   },
   {
+    name: "Shabana Khan",
+    affiliation: "IISER Pune, India",
+    title: "Professor",
+    researchAreas: [
+      "Main Group Chemistry",
+      "Metal Free Catalysis",
+      "Ligand Catalysts",
+    ],
+    bio: "Expert in main group chemistry, metal-free catalyst development, and ligands in catalytic reactions.",
+    image: "/s43.webp",
+  },
+  {
     name: "Amitava Das",
     affiliation: "IISER Kolkata, India",
     title: "Professor",
@@ -370,8 +382,7 @@ const invitedSpeakers: Speaker[] = [
   },
   {
     name: "Basudev Sahoo",
-    affiliation:
-      "IISER Thiruvananthapuram, India",
+    affiliation: "IISER Thiruvananthapuram, India",
     title: "Professor",
     researchAreas: ["Sustainable Synthesis", "Sustainable Catalysis"],
     bio: "Expert in sustainable organic synthesis and catalysis.",
@@ -416,18 +427,17 @@ const invitedSpeakers: Speaker[] = [
     name: "Shikha Gandhi",
     affiliation: "IISER Berhampur, India",
     title: "Professor",
-    researchAreas: [
-      "Enantioselective Catalysis",
-      "Asymmetric Catalysis",
-    ],
+    researchAreas: ["Enantioselective Catalysis", "Asymmetric Catalysis"],
     bio: "Expert in enantioselective and asymmetric catalysis, and using them to provide practical solutions.",
-  }
+  },
 ];
 
 let i = 1;
 invitedSpeakers.forEach((speaker) => {
-  speaker.image = `/s${i}.webp`;
-  i += 1;
+  if (speaker.image == null) {
+    speaker.image = `/s${i}.webp`;
+    i += 1;
+  }
 });
 
 function SpeakerCard({
