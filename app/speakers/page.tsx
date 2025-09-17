@@ -255,6 +255,18 @@ const invitedSpeakers: Speaker[] = [
     bio: "Expert in fluorine chemistry and medicinal chemistry applications.",
   },
   {
+    name: "Ch. Raji Reddy",
+    affiliation: "CSIR-IICT, India",
+    title: "Chief Scientist & Chair Department",
+    researchAreas: [
+      "Dearomatization Chemistry",
+      "N-Cyanamide Chemistry",
+      "Enyne-assisted annulation",
+    ],
+    bio: "Leading researcher in dearomatization chemistry, annulation reactions with Enyne assistance, and N-cyanamide chemistry.",
+    image: "/s44.webp",
+  },
+  {
     name: "Takato Mitsudome",
     affiliation: "Osaka University, Japan",
     title: "Professor",
@@ -430,11 +442,67 @@ const invitedSpeakers: Speaker[] = [
     researchAreas: ["Enantioselective Catalysis", "Asymmetric Catalysis"],
     bio: "Expert in enantioselective and asymmetric catalysis, and using them to provide practical solutions.",
   },
+  {
+    name: "Dr. Sandip Murarka",
+    affiliation: "IIT Jodhpur, India",
+    title: "Professor",
+    researchAreas: [
+      "Photoredox Catalysis",
+      "Asymmetric Catalysis",
+      "Medicinal Chemistry"
+    ],
+    bio: "Expert in photoredox catalysis, asymmetric catalysis, and medicinal chemistry.",
+  },
+  {
+    name: "Dr. Rambabu Chegondi",
+    affiliation: "CSIR-IICT, Hyderabad, India",
+    title: "Chief Scientist",
+    researchAreas: [
+      "Enantio- and Diastereoselective Desymmetrization Methods",
+      "Transition-Metal Catalyzed Decarboxylative Cross-Couplings",
+      "Total Synthesis of Bio-Active Natural Products",
+    ],
+    bio: "Expert in enantio- and diastereoselective desymmetrization methods, transition-metal catalyzed decarboxylative cross-couplings, and total synthesis of bio-active natural products.",
+    image: "/s45.webp",
+  },
+  {
+    name: "Dr. Joyram Guin",
+    affiliation: "IACS Kolkata, India",
+    title: "Professor",
+    researchAreas: [
+      "Radical Processes",
+      "transition metal catalysis",
+      "Organocatalysis"
+    ],
+    bio: "Expert in radical processes, transition metal catalysis, and organocatalysis.",
+  },
+  {
+    name: "Dr. Valentin Wittmann",
+    affiliation: "University of Konstanz",
+    title: "Professor",
+    researchAreas: [
+      "Carbohydrate-Protein Interactions",
+      "Multivalent Interactions",
+      "Glycopeptides"
+    ],
+    bio: "Expert in carbohydrate-protein interactions, multivalent interactions, and glycopeptides.",
+  }
 ];
+
+// Track manually assigned images
+const manualImages = new Set(
+  invitedSpeakers
+    .filter(speaker => speaker.image)
+    .map(speaker => speaker.image)
+);
 
 let i = 1;
 invitedSpeakers.forEach((speaker) => {
   if (speaker.image == null) {
+    // Find next available default image
+    while (manualImages.has(`/s${i}.webp`)) {
+      i += 1;
+    }
     speaker.image = `/s${i}.webp`;
     i += 1;
   }
