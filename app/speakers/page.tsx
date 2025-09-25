@@ -121,7 +121,7 @@ const invitedSpeakers: Speaker[] = [
       "Carbohydrate Chemistry",
       "Supramolecular Chemistry",
     ],
-    bio: "Specialist in asymmetric catalysis and mechanistic elucidation.",
+    bio: "Leading expert in asymmetric catalysis and mechanistic elucidation.",
   },
   {
     name: "Jyotirmayee Dash",
