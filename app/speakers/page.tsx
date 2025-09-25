@@ -421,8 +421,8 @@ const invitedSpeakers: Speaker[] = [
     name: "Lisa Roy",
     affiliation: "IIT Kharagpur, India",
     title: "Professor",
-    researchAreas: ["Metalloenzymes", "Organic catalysts", "MOF/COF catalysts"],
-    bio: "Expert in metalloenzymes, organic catalysts, and MOF/COF catalysts.",
+    researchAreas: ["Computational Chemistry", "Metalloenzymes", "Catalysts"],
+    bio: "Expert in computational chemistry, metalloenzymes, and catalysts.",
   },
   {
     name: "Rajarshi Samanta",
@@ -449,7 +449,7 @@ const invitedSpeakers: Speaker[] = [
     researchAreas: [
       "Photoredox Catalysis",
       "Asymmetric Catalysis",
-      "Medicinal Chemistry"
+      "Medicinal Chemistry",
     ],
     bio: "Expert in photoredox catalysis, asymmetric catalysis, and medicinal chemistry.",
   },
@@ -472,7 +472,7 @@ const invitedSpeakers: Speaker[] = [
     researchAreas: [
       "Radical Processes",
       "transition metal catalysis",
-      "Organocatalysis"
+      "Organocatalysis",
     ],
     bio: "Expert in radical processes, transition metal catalysis, and organocatalysis.",
   },
@@ -483,17 +483,17 @@ const invitedSpeakers: Speaker[] = [
     researchAreas: [
       "Carbohydrate-Protein Interactions",
       "Multivalent Interactions",
-      "Glycopeptides"
+      "Glycopeptides",
     ],
     bio: "Expert in carbohydrate-protein interactions, multivalent interactions, and glycopeptides.",
-  }
+  },
 ];
 
 // Track manually assigned images
 const manualImages = new Set(
   invitedSpeakers
-    .filter(speaker => speaker.image)
-    .map(speaker => speaker.image)
+    .filter((speaker) => speaker.image)
+    .map((speaker) => speaker.image)
 );
 
 let i = 1;
