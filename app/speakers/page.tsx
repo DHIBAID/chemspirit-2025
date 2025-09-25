@@ -117,9 +117,9 @@ const invitedSpeakers: Speaker[] = [
     affiliation: "University College Dublin, Ireland",
     title: "Professor",
     researchAreas: [
-      "Organic Synthesis",
-      "Natural Products",
-      "Medicinal Chemistry",
+      "Non-covalent Catalysis",
+      "Asymmetric Catalysis",
+      "Supramolecular Chemistry",
     ],
     bio: "Specialist in natural product synthesis and medicinal chemistry.",
   },
