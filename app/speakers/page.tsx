@@ -118,10 +118,10 @@ const invitedSpeakers: Speaker[] = [
     title: "Professor",
     researchAreas: [
       "Non-covalent Catalysis",
-      "Asymmetric Catalysis",
+      "Carbohydrate Chemistry",
       "Supramolecular Chemistry",
     ],
-    bio: "Specialist in Non-covalent, asymmetric catalysis and supramolecular chemistry.",
+    bio: "Specialist in asymmetric catalysis and mechanistic elucidation.",
   },
   {
     name: "Jyotirmayee Dash",
