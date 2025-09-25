@@ -121,7 +121,7 @@ const invitedSpeakers: Speaker[] = [
       "Asymmetric Catalysis",
       "Supramolecular Chemistry",
     ],
-    bio: "Specialist in natural product synthesis and medicinal chemistry.",
+    bio: "Specialist in Non-covalent, asymmetric catalysis and supramolecular chemistry.",
   },
   {
     name: "Jyotirmayee Dash",
