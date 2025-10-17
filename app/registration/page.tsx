@@ -40,10 +40,12 @@ export default function RegistrationPage() {
             Join ChemSpirit 2025: Open to all students, faculty members, and
             industry persons.
           </p>
-          <p className="text-lg font-roboto font-bold">
+            <p className="text-lg font-roboto font-bold">
             All participants must complete the registration process. <br />
-            Last Date for Registration and Abstract Submission: October 17, 2025
-          </p>
+            Last Date for Registration and Abstract Submission:
+            <span className="line-through">October 17, 2025</span>
+            October 31, 2025
+            </p>
         </div>
 
         {/* Registration Categories */}
