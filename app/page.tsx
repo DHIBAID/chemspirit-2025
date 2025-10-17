@@ -111,6 +111,14 @@ export default function HomePage() {
                   <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                   <span>Mechanistic studies in chemical science</span>
                 </li>
+                <li className="flex items-start space-x-3">
+                  <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <span>Green House gas activation</span>
+                </li>
+                <li className="flex items-start space-x-3">
+                  <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <span>Green Synthesis</span>
+                </li>
                 {/* <li className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                   <span>
