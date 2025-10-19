@@ -51,7 +51,7 @@ export default function SchedulePage() {
                   <div className="flex items-center space-x-3">
                     <MapPin className="w-5 h-5 text-light-accent" />
                     <span className="font-roboto">
-                      Main Auditorium - Keynote Lectures
+                      Invited Lectures
                     </span>
                   </div>
                   <div className="flex items-center space-x-3">
