@@ -40,11 +40,10 @@ export default function RegistrationPage() {
             Join ChemSpirit 2025: Open to all students, faculty members, and
             industry persons.
           </p>
-            <p className="text-lg font-roboto font-bold">
+          <p className="text-lg font-roboto font-bold">
             All participants must complete the registration process. <br />
-            Last Date for Registration and Abstract Submission: 
-            October 31, 2025
-            </p>
+            Last Date for Registration and Abstract Submission: October 31, 2025
+          </p>
         </div>
 
         {/* Registration Categories */}
@@ -53,7 +52,11 @@ export default function RegistrationPage() {
             <h2 className="text-3xl font-sansation font-bold text-dark-primary">
               Registration Categories
             </h2>
-            <p className="mb-4">*All costs are exclusive of GST.<br />Registration fees is not refundable.</p>
+            <p className="mb-4">
+              *All costs are exclusive of GST.
+              <br />
+              Registration fees is not refundable.
+            </p>
             <div className="w-24 h-1 bg-brand-primary mx-auto mb-6"></div>
           </div>
           <div className="flex flex-wrap justify-center gap-6">
@@ -197,7 +200,7 @@ export default function RegistrationPage() {
             </h2>
             <div className="w-24 h-1 bg-brand-primary mx-auto mb-6"></div>
           </div>
-          <div className="bg-white p-8 rounded-lg shadow-lg">
+          <div className="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="text-center">
                 <div className="w-16 h-16 bg-brand-primary rounded-full flex items-center justify-center mx-auto mb-4">
@@ -272,7 +275,7 @@ export default function RegistrationPage() {
         </section>
 
         {/* Contact Information */}
-        <section>
+        <section className="mb-16">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">
               Registration Queries
@@ -301,6 +304,144 @@ export default function RegistrationPage() {
                   <br />
                   IIT Hyderabad, Kandi
                 </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Poster Information */}
+        <section>
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">
+              Poster Guidelines
+            </h2>
+            <div className="w-24 h-1 bg-brand-primary mx-auto mb-4"></div>
+          </div>
+          <div className="bg-white px-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+            <div className="flex flex-col md:flex-row gap-2 items-center justify-center">
+              <div className="flex flex-col justify-center text-center md:text-left max-w-md">
+                <h3 className="text-xl font-sansation font-bold text-dark-primary mb-4">
+                  Poster Presentation Requirements
+                </h3>
+                <p className="font-roboto text-gray-700">
+                  For poster presentations, the poster size should be A0 in
+                  PowerPoint. The width is <strong>84.1 cm</strong> and the
+                  height is <strong>118.9 cm</strong>.
+                </p>
+              </div>
+              <div className="flex justify-center items-center flex-shrink-0">
+                <svg width="280" height="380" viewBox="0 0 280 380">
+                  {/* Poster rectangle */}
+                  <rect
+                    x="70"
+                    y="70"
+                    width="140"
+                    height="198"
+                    fill="#f8f9fa"
+                    stroke="#198cc4"
+                    strokeWidth="3"
+                    strokeDasharray="8,8"
+                  />
+
+                  {/* Width dimension line */}
+                  <line
+                    x1="70"
+                    y1="45"
+                    x2="210"
+                    y2="45"
+                    stroke="#333"
+                    strokeWidth="2"
+                  />
+                  <line
+                    x1="70"
+                    y1="35"
+                    x2="70"
+                    y2="55"
+                    stroke="#333"
+                    strokeWidth="2"
+                  />
+                  <line
+                    x1="210"
+                    y1="35"
+                    x2="210"
+                    y2="55"
+                    stroke="#333"
+                    strokeWidth="2"
+                  />
+                  <text
+                    x="140"
+                    y="32"
+                    textAnchor="middle"
+                    fontSize="14"
+                    fill="#333"
+                    fontFamily="Arial"
+                    fontWeight="600"
+                  >
+                    84.1 cm
+                  </text>
+
+                  {/* Height dimension line */}
+                  <line
+                    x1="35"
+                    y1="70"
+                    x2="35"
+                    y2="268"
+                    stroke="#333"
+                    strokeWidth="2"
+                  />
+                  <line
+                    x1="25"
+                    y1="70"
+                    x2="45"
+                    y2="70"
+                    stroke="#333"
+                    strokeWidth="2"
+                  />
+                  <line
+                    x1="25"
+                    y1="268"
+                    x2="45"
+                    y2="268"
+                    stroke="#333"
+                    strokeWidth="2"
+                  />
+                  <text
+                    x="20"
+                    y="175"
+                    textAnchor="middle"
+                    fontSize="14"
+                    fill="#333"
+                    fontFamily="Arial"
+                    fontWeight="600"
+                    transform="rotate(-90, 20, 175)"
+                  >
+                    118.9 cm
+                  </text>
+
+                  {/* A0 label */}
+                  <text
+                    x="140"
+                    y="165"
+                    textAnchor="middle"
+                    fontSize="20"
+                    fill="#198cc4"
+                    fontFamily="Arial"
+                    fontWeight="bold"
+                  >
+                    A0
+                  </text>
+                  <text
+                    x="140"
+                    y="185"
+                    textAnchor="middle"
+                    fontSize="14"
+                    fill="#666"
+                    fontFamily="Arial"
+                    fontWeight="500"
+                  >
+                    Portrait
+                  </text>
+                </svg>
               </div>
             </div>
           </div>
