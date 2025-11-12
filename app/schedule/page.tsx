@@ -2,7 +2,7 @@ import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Clock, MapPin, Users, Coffee, Utensils } from "lucide-react";
+import { Clock, MapPin, Users, Coffee, Utensils, File } from "lucide-react";
 
 export default function SchedulePage() {
   return (
@@ -25,11 +25,21 @@ export default function SchedulePage() {
         {/* Schedule Notice */}
         <div className="bg-brand-primary text-white p-6 rounded-lg mb-12 text-center">
           <h2 className="text-2xl font-sansation font-bold mb-2">
-            Schedule Coming Soon
+            Conference Schedule
           </h2>
+          <a
+            href="/schedule_compressed.pdf"
+            download
+            className="inline-block mt-4 mb-2 px-6 py-2 bg-light-accent text-dark-primary font-sansation font-bold rounded hover:bg-dark-primary hover:text-white transition"
+          >
+            Download Schedule
+          </a>
           <p className="text-lg font-roboto">
-            The detailed conference schedule with session timings and speaker
-            information will be published shortly.
+            <iframe
+              src="/schedule.pdf"
+              className="w-full h-[600px] border-0"
+              title="Conference Schedule"
+            ></iframe>
           </p>
         </div>
 
