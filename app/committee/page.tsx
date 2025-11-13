@@ -102,12 +102,23 @@ const scientificAdvisory: CommitteeMember[] = [
   {
     name: "Prof. Buddhadeb Chattopadhyay",
     designation: "Professor",
-    affiliation: "Indian Institutes of Science Education and Research Pune, India",
+    affiliation:
+      "Indian Institutes of Science Education and Research Pune, India",
   },
   {
     name: "Prof. Akkattu Biju",
     designation: "Professor",
     affiliation: "Indian Institute of Science, Bangalore, India",
+  },
+  {
+    name: "Prof Sebastian Wohlrab",
+    designation: "Professor",
+    affiliation: "Leibniz Institute for Catalysis, Rostock, Germany",
+  },
+  {
+    name: "Prof Takato Mitsudome",
+    designation: "Professor",
+    affiliation: "Graduate School of Engineering Science at Osaka University, Japan",
   },
   {
     name: "Prof. Alexei V. Demchenko",
