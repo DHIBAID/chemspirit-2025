@@ -619,6 +619,58 @@ export default function SpeakersPage() {
           </div>
         </section>
 
+        {/* Faculty Abstracts */}
+        <section className="mt-16">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">
+              Faculty Abstracts
+            </h2>
+            <div className="w-24 h-1 bg-brand-primary mx-auto mb-6"></div>
+          </div>
+          <div className="bg-brand-primary text-white p-6 rounded-lg mb-12">
+            <a
+              href="/faculty_abstracts.pdf"
+              download
+              className="inline-block mt-4 mb-4 px-6 py-2 bg-light-accent text-dark-primary font-sansation font-bold rounded hover:bg-dark-primary hover:text-white transition"
+            >
+              Download Faculty Abstracts
+            </a>
+            <div className="bg-white rounded">
+              <iframe
+                src="/faculty_abstracts.pdf"
+                className="w-full h-[600px] border-0"
+                title="Faculty Abstracts"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+        {/* Student Abstracts */}
+        <section className="mt-16">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">
+              Student Abstracts
+            </h2>
+            <div className="w-24 h-1 bg-brand-primary mx-auto mb-6"></div>
+          </div>
+          <div className="bg-brand-primary text-white p-6 rounded-lg mb-12">
+            <a
+              href="/student_abstracts.pdf"
+              download
+              className="inline-block mt-4 mb-4 px-6 py-2 bg-light-accent text-dark-primary font-sansation font-bold rounded hover:bg-dark-primary hover:text-white transition"
+            >
+              Download Student Abstracts
+            </a>
+            <div className="bg-white rounded">
+              <iframe
+                src="/student_abstracts.pdf"
+                className="w-full h-[600px] border-0"
+                title="Student Abstracts"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
         {/* Call for Speakers */}
         <section className="mt-16 bg-light-bg p-8 rounded-lg">
           <div className="text-center">
