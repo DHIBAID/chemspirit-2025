@@ -14,479 +14,479 @@ interface Speaker {
 }
 
 const invitedSpeakers: Speaker[] = [
-  {
-    name: "M. Carmen Galan",
-    affiliation: "University of Bristol, UK",
-    title: "Professor",
-    researchAreas: [
-      "Carbohydrate Chemistry",
-      "Chemical Biology",
-      "Glycobiology",
-    ],
-    bio: "Expert in carbohydrate chemistry and chemical biology applications.",
-  },
-  {
-    name: "Alexei V. Demchenko",
-    affiliation: "Saint Louis University, USA",
-    title: "Professor",
-    researchAreas: [
-      "Carbohydrate Chemistry",
-      "Glycosylation",
-      "Synthetic Chemistry",
-    ],
-    bio: "Leading researcher in carbohydrate synthesis and glycosylation reactions.",
-  },
-  {
-    name: "Pawel Dydio",
-    affiliation: "University of Cambridge, UK",
-    title: "Professor",
-    researchAreas: [
-      "Catalysis",
-      "Asymmetric Synthesis",
-      "Organometallic Chemistry",
-    ],
-    bio: "Expert in asymmetric catalysis and organometallic chemistry.",
-  },
-  {
-    name: "Matthias Beller",
-    affiliation: "LIKAT, Rostock, Germany",
-    title: "Professor",
-    researchAreas: ["Catalysis", "Energy", "Sustainable Synthesis"],
-    bio: "Leading researcher in homogeneous and heterogeneous catalysis for the sustainable synthesis and energy technologies.",
-  },
-  {
-    name: "Buddhadeb Chattopadhyay",
-    affiliation: "IISER Pune, India",
-    title: "Professor",
-    researchAreas: [
-      "Organic Synthesis",
-      "C-H Activation",
-      "Medicinal Chemistry",
-    ],
-    bio: "Expert in C-H activation and synthetic methodology development.",
-  },
-  {
-    name: "Akkattu Biju",
-    affiliation: "IISc Bangalore, India",
-    title: "Professor",
-    researchAreas: [
-      "Organic Synthesis",
-      "N-Heterocyclic Carbenes",
-      "Catalysis",
-    ],
-    bio: "Specialist in N-heterocyclic carbene catalysis and organic synthesis.",
-  },
-  {
-    name: "Debabrata Maiti",
-    affiliation: "IIT Bombay, India",
-    title: "Professor",
-    researchAreas: ["C-H Activation", "Catalysis", "Synthetic Methodology"],
-    bio: "Leading researcher in C-H activation and synthetic methodology.",
-  },
-  {
-    name: "Michaela Wimmerova",
-    affiliation: "Masaryk University, Czech Republic",
-    title: "Professor",
-    researchAreas: ["Structural Biology", "Protein Chemistry", "Glycobiology"],
-    bio: "Expert in structural biology and protein-carbohydrate interactions.",
-  },
-  {
-    name: "Santanu Mukherjee",
-    affiliation: "IISc Bangalore, India",
-    title: "Professor",
-    researchAreas: [
-      "Organocatalysis",
-      "Asymmetric Synthesis",
-      "Methodology Development",
-    ],
-    bio: "Leading researcher in organocatalysis and asymmetric synthesis.",
-  },
-  {
-    name: "Sebastian Wohlrab",
-    affiliation: "LIKAT, Rostock, Germany",
-    title: "Professor",
-    researchAreas: [
-      "Heterogeneous Catalysis",
-      "Materials Chemistry",
-      "Sustainable Chemistry",
-    ],
-    bio: "Leading researcher in Heterogeneous Catalytic Processes and sustainable catalytic reactions.",
-  },
-  {
-    name: "Charles Loh",
-    affiliation: "University College Dublin, Ireland",
-    title: "Professor",
-    researchAreas: [
-      "Non-covalent Catalysis",
-      "Carbohydrate Chemistry",
-      "Supramolecular Chemistry",
-    ],
-    bio: "Leading expert in asymmetric catalysis and mechanistic elucidation.",
-  },
-  {
-    name: "Jyotirmayee Dash",
-    affiliation: "IACS, Kolkata, India",
-    title: "Professor",
-    researchAreas: [
-      "Supramolecular Chemistry",
-      "Chemical Biology",
-      "Nucleic Acids",
-    ],
-    bio: "Expert in supramolecular chemistry and nucleic acid interactions.",
-  },
-  {
-    name: "Dhevalapally B. Ramachary",
-    affiliation: "University of Hyderabad, India",
-    title: "Professor",
-    researchAreas: [
-      "Organocatalysis",
-      "Asymmetric Synthesis",
-      "Green Chemistry",
-    ],
-    bio: "Leading researcher in organocatalysis and green synthetic methods.",
-  },
-  {
-    name: "Venkata Narayana Kalevaru",
-    affiliation: "LIKAT Rostock, Germany",
-    title: "Professor",
-    researchAreas: [
-      "Heterogeneous Catalysis",
-      "Oxidation Chemistry",
-      "Industrial Chemistry",
-    ],
-    bio: "Expert in heterogeneous catalysis and industrial chemical processes.",
-  },
-  {
-    name: "Raghavan B. Sunoj",
-    affiliation: "IIT Bombay, India",
-    title: "Professor",
-    researchAreas: [
-      "Computational Chemistry",
-      "Catalysis",
-      "Reaction Mechanisms",
-    ],
-    bio: "Leading researcher in computational chemistry and catalytic mechanisms.",
-  },
-  {
-    name: "Ganesh Venkataraman",
-    affiliation: "IIT Kharagpur, India",
-    title: "Professor",
-    researchAreas: [
-      "Organic Synthesis",
-      "Methodology Development",
-      "Natural Products",
-    ],
-    bio: "Expert in synthetic methodology and natural product chemistry.",
-  },
-  {
-    name: "Pintu Kumar Mandal",
-    affiliation: "CSIR-CDRI Lucknow, India",
-    title: "Principal Scientist",
-    researchAreas: [
-      "Medicinal Chemistry",
-      "Drug Discovery",
-      "Chemical Biology",
-    ],
-    bio: "Specialist in medicinal chemistry and drug discovery research.",
-  },
-  {
-    name: "Gopal Chandru Senadi",
-    affiliation: "SRM Institute, India",
-    title: "Professor",
-    researchAreas: ["Organic Synthesis", "Catalysis", "Green Chemistry"],
-    bio: "Expert in organic synthesis and sustainable chemical processes.",
-  },
-  {
-    name: "Alakesh Bisai",
-    affiliation: "IISER, Kolkata, India",
-    title: "Professor",
-    researchAreas: [
-      "Natural Products",
-      "Total Synthesis",
-      "Medicinal Chemistry",
-    ],
-    bio: "Leading researcher in natural product total synthesis.",
-  },
-  {
-    name: "Dattatraya Dethe",
-    affiliation: "IIT, Kanpur, India",
-    title: "Professor",
-    researchAreas: [
-      "Natural Products",
-      "Organic Synthesis",
-      "Methodology Development",
-    ],
-    bio: "Expert in natural product synthesis and synthetic methodology.",
-  },
-  {
-    name: "Mahiuddin Baidya",
-    affiliation: "IIT, Madras, India",
-    title: "Professor",
-    researchAreas: [
-      "Organocatalysis",
-      "Asymmetric Synthesis",
-      "C-H Activation",
-    ],
-    bio: "Specialist in organocatalysis and asymmetric transformation reactions.",
-  },
-  {
-    name: "Bhisma Kumar Patel",
-    affiliation: "IIT Guwahati, India",
-    title: "Professor",
-    researchAreas: ["Organic Synthesis", "Green Chemistry", "Catalysis"],
-    bio: "Expert in green chemistry and sustainable synthetic methods.",
-  },
-  {
-    name: "M. Christina White",
-    affiliation: "University of Illinois, USA",
-    title: "Professor",
-    researchAreas: ["C-H Activation", "Catalysis", "Synthetic Chemistry"],
-    bio: "Leading researcher in selective C-H functionalization and catalysis.",
-  },
-  {
-    name: "Pavel Mykhailiuk",
-    affiliation: "Enamine Ltd., Ukraine",
-    title: "Professor",
-    researchAreas: [
-      "Medicinal Chemistry",
-      "Fluorine Chemistry",
-      "Drug Discovery",
-    ],
-    bio: "Expert in fluorine chemistry and medicinal chemistry applications.",
-  },
-  {
-    name: "Ch. Raji Reddy",
-    affiliation: "CSIR-IICT, India",
-    title: "Chief Scientist & Chair Department",
-    researchAreas: [
-      "Dearomatization Chemistry",
-      "N-Cyanamide Chemistry",
-      "Enyne-assisted annulation",
-    ],
-    bio: "Leading researcher in dearomatization chemistry, annulation reactions with Enyne assistance, and N-cyanamide chemistry.",
-    image: "/s44.webp",
-  },
-  {
-    name: "Takato Mitsudome",
-    affiliation: "Osaka University, Japan",
-    title: "Professor",
-    researchAreas: [
-      "Heterogeneous Catalysis",
-      "Nanoparticles",
-      "Green Chemistry",
-    ],
-    bio: "Specialist in heterogeneous catalysis and nanomaterial chemistry.",
-  },
-  {
-    name: "Kuntal Manna",
-    affiliation: "IIT Delhi, India",
-    title: "Professor",
-    researchAreas: ["Materials Chemistry", "Porous Materials", "Catalysis"],
-    bio: "Expert in porous materials and heterogeneous catalysis.",
-  },
-  {
-    name: "Dimpy Kalia",
-    affiliation: "IISER Bhopal, India",
-    title: "Professor",
-    researchAreas: [
-      "Chemical Biology",
-      "Bioorganic Chemistry",
-      "Drug Discovery",
-    ],
-    bio: "Leading researcher in chemical biology and bioorganic chemistry.",
-  },
-  {
-    name: "Jagadeesh Rajenahally",
-    affiliation: "LIKAT, Rostock, Germany",
-    title: "Professor",
-    researchAreas: ["Catalysis", "Nitrogen Chemistry", "Sustainable Chemistry"],
-    bio: "Expert in nitrogen fixation and sustainable catalytic processes.",
-  },
-  {
-    name: "Charles Gauthier",
-    affiliation: "INRS-UQAC, Canada",
-    title: "Professor",
-    researchAreas: [
-      "Carbohydrate Chemistry",
-      "Glycobiology",
-      "Chemical Biology",
-    ],
-    bio: "Specialist in carbohydrate chemistry and glycobiological applications.",
-  },
-  {
-    name: "Shabana Khan",
-    affiliation: "IISER Pune, India",
-    title: "Professor",
-    researchAreas: [
-      "Main Group Chemistry",
-      "Metal Free Catalysis",
-      "Ligand Catalysts",
-    ],
-    bio: "Expert in main group chemistry, metal-free catalyst development, and ligands in catalytic reactions.",
-    image: "/s43.webp",
-  },
-  {
-    name: "Amitava Das",
-    affiliation: "IISER Kolkata, India",
-    title: "Professor",
-    researchAreas: [
-      "Supramolecular Chemistry",
-      "Materials Chemistry",
-      "Sensors",
-    ],
-    bio: "Expert in supramolecular chemistry and chemical sensors.",
-  },
-  {
-    name: "Balaraman Ekambaram",
-    affiliation: "IISER Tirupati, India",
-    title: "Professor",
-    researchAreas: [
-      "Catalysis",
-      "Organometallic Chemistry",
-      "Sustainable Chemistry",
-    ],
-    bio: "Leading researcher in homogeneous catalysis and sustainable chemistry.",
-  },
-  {
-    name: "Aslam Shaikh",
-    affiliation: "IIT Ropar, India",
-    title: "Professor",
-    researchAreas: [
-      "Organic Synthesis",
-      "Medicinal Chemistry",
-      "Chemical Biology",
-    ],
-    bio: "Expert in organic synthesis and medicinal chemistry applications.",
-  },
-  {
-    name: "Srikrishna Bera",
-    affiliation: "IIT Tirupati, India",
-    title: "Professor",
-    researchAreas: [
-      "Synthetic Methodologies",
-      "Molecular Editing",
-      "Medicinal Chemistry",
-    ],
-    bio: "Expert in cross-coupling reactions, radical-mediated methodologies, and molecular editing strategies for complex molecule synthesis.",
-  },
-  {
-    name: "Pankaj Chauhan",
-    affiliation: "IIT Jammu, India",
-    title: "Professor",
-    researchAreas: [
-      "Organocatalysis",
-      "Electrocatalysis",
-      "Photocatalysis",
-      "Cooperative catalysis",
-    ],
-    bio: "Expert in organocatalysis, electrocatalysis, photocatalysis, and cooperative catalysis.",
-  },
-  {
-    name: "Basker Sundararaju",
-    affiliation: "IIT Kanpur, India",
-    title: "Professor",
-    researchAreas: [
-      "Organic Synthesis",
-      "Ligand Design",
-      "Bond Functionalization",
-    ],
-    bio: "Expert in organic synthesis, ligand design and C-C or C-H bond functionalization.",
-  },
-  {
-    name: "Basudev Sahoo",
-    affiliation: "IISER Thiruvananthapuram, India",
-    title: "Professor",
-    researchAreas: ["Sustainable Synthesis", "Sustainable Catalysis"],
-    bio: "Expert in sustainable organic synthesis and catalysis.",
-  },
-  {
-    name: "Pazhamalai Anbarasan",
-    affiliation: "IIT Madras, India",
-    title: "Professor",
-    researchAreas: [
-      "Organometallic Catalysis",
-      "Targeted Synthesis",
-      "Synergistic Catalysis",
-    ],
-    bio: "Expert in organometallic and synergistic catalysis and targeted synthesis.",
-  },
-  {
-    name: "Dongari Yadagiri",
-    affiliation: "IIT Roorkee, India",
-    title: "Professor",
-    researchAreas: ["Organic Synthesis", "Biological Synthesis"],
-    bio: "Expert in organic and biological synthesis.",
-  },
-  {
-    name: "Lisa Roy",
-    affiliation: "IIT Kharagpur, India",
-    title: "Professor",
-    researchAreas: ["Computational Chemistry", "Metalloenzymes", "Catalysts"],
-    bio: "Expert in computational chemistry, metalloenzymes, and catalysts.",
-  },
-  {
-    name: "Rajarshi Samanta",
-    affiliation: "IIT Kharagpur, India",
-    title: "Professor",
-    researchAreas: [
-      "Transition Metal Catalysts",
-      "Bioactive Synthesis",
-      "Heterocyclic Chemistry",
-    ],
-    bio: "Expert in transition metal catalysis and bioactive molecule synthesis.",
-  },
-  {
-    name: "Shikha Gandhi",
-    affiliation: "IISER Berhampur, India",
-    title: "Professor",
-    researchAreas: ["Enantioselective Catalysis", "Asymmetric Catalysis"],
-    bio: "Expert in enantioselective and asymmetric catalysis, and using them to provide practical solutions.",
-  },
-  {
-    name: "Dr. Sandip Murarka",
-    affiliation: "IIT Jodhpur, India",
-    title: "Professor",
-    researchAreas: [
-      "Photoredox Catalysis",
-      "Asymmetric Catalysis",
-      "Medicinal Chemistry",
-    ],
-    bio: "Expert in photoredox catalysis, asymmetric catalysis, and medicinal chemistry.",
-  },
-  {
-    name: "Dr. Rambabu Chegondi",
-    affiliation: "CSIR-IICT, Hyderabad, India",
-    title: "Chief Scientist",
-    researchAreas: [
-      "Enantio- and Diastereoselective Desymmetrization Methods",
-      "Transition-Metal Catalyzed Decarboxylative Cross-Couplings",
-      "Total Synthesis of Bio-Active Natural Products",
-    ],
-    bio: "Expert in enantio- and diastereoselective desymmetrization methods, transition-metal catalyzed decarboxylative cross-couplings, and total synthesis of bio-active natural products.",
-    image: "/s45.webp",
-  },
-  {
-    name: "Dr. Joyram Guin",
-    affiliation: "IACS Kolkata, India",
-    title: "Professor",
-    researchAreas: [
-      "Radical Processes",
-      "transition metal catalysis",
-      "Organocatalysis",
-    ],
-    bio: "Expert in radical processes, transition metal catalysis, and organocatalysis.",
-  },
-  {
-    name: "Dr. Valentin Wittmann",
-    affiliation: "University of Konstanz",
-    title: "Professor",
-    researchAreas: [
-      "Carbohydrate-Protein Interactions",
-      "Multivalent Interactions",
-      "Glycopeptides",
-    ],
-    bio: "Expert in carbohydrate-protein interactions, multivalent interactions, and glycopeptides.",
-  },
+  // {
+  //   name: "M. Carmen Galan",
+  //   affiliation: "University of Bristol, UK",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Carbohydrate Chemistry",
+  //     "Chemical Biology",
+  //     "Glycobiology",
+  //   ],
+  //   bio: "Expert in carbohydrate chemistry and chemical biology applications.",
+  // },
+  // {
+  //   name: "Alexei V. Demchenko",
+  //   affiliation: "Saint Louis University, USA",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Carbohydrate Chemistry",
+  //     "Glycosylation",
+  //     "Synthetic Chemistry",
+  //   ],
+  //   bio: "Leading researcher in carbohydrate synthesis and glycosylation reactions.",
+  // },
+  // {
+  //   name: "Pawel Dydio",
+  //   affiliation: "University of Cambridge, UK",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Catalysis",
+  //     "Asymmetric Synthesis",
+  //     "Organometallic Chemistry",
+  //   ],
+  //   bio: "Expert in asymmetric catalysis and organometallic chemistry.",
+  // },
+  // {
+  //   name: "Matthias Beller",
+  //   affiliation: "LIKAT, Rostock, Germany",
+  //   title: "Professor",
+  //   researchAreas: ["Catalysis", "Energy", "Sustainable Synthesis"],
+  //   bio: "Leading researcher in homogeneous and heterogeneous catalysis for the sustainable synthesis and energy technologies.",
+  // },
+  // {
+  //   name: "Buddhadeb Chattopadhyay",
+  //   affiliation: "IISER Pune, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organic Synthesis",
+  //     "C-H Activation",
+  //     "Medicinal Chemistry",
+  //   ],
+  //   bio: "Expert in C-H activation and synthetic methodology development.",
+  // },
+  // {
+  //   name: "Akkattu Biju",
+  //   affiliation: "IISc Bangalore, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organic Synthesis",
+  //     "N-Heterocyclic Carbenes",
+  //     "Catalysis",
+  //   ],
+  //   bio: "Specialist in N-heterocyclic carbene catalysis and organic synthesis.",
+  // },
+  // {
+  //   name: "Debabrata Maiti",
+  //   affiliation: "IIT Bombay, India",
+  //   title: "Professor",
+  //   researchAreas: ["C-H Activation", "Catalysis", "Synthetic Methodology"],
+  //   bio: "Leading researcher in C-H activation and synthetic methodology.",
+  // },
+  // {
+  //   name: "Michaela Wimmerova",
+  //   affiliation: "Masaryk University, Czech Republic",
+  //   title: "Professor",
+  //   researchAreas: ["Structural Biology", "Protein Chemistry", "Glycobiology"],
+  //   bio: "Expert in structural biology and protein-carbohydrate interactions.",
+  // },
+  // {
+  //   name: "Santanu Mukherjee",
+  //   affiliation: "IISc Bangalore, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organocatalysis",
+  //     "Asymmetric Synthesis",
+  //     "Methodology Development",
+  //   ],
+  //   bio: "Leading researcher in organocatalysis and asymmetric synthesis.",
+  // },
+  // {
+  //   name: "Sebastian Wohlrab",
+  //   affiliation: "LIKAT, Rostock, Germany",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Heterogeneous Catalysis",
+  //     "Materials Chemistry",
+  //     "Sustainable Chemistry",
+  //   ],
+  //   bio: "Leading researcher in Heterogeneous Catalytic Processes and sustainable catalytic reactions.",
+  // },
+  // {
+  //   name: "Charles Loh",
+  //   affiliation: "University College Dublin, Ireland",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Non-covalent Catalysis",
+  //     "Carbohydrate Chemistry",
+  //     "Supramolecular Chemistry",
+  //   ],
+  //   bio: "Leading expert in asymmetric catalysis and mechanistic elucidation.",
+  // },
+  // {
+  //   name: "Jyotirmayee Dash",
+  //   affiliation: "IACS, Kolkata, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Supramolecular Chemistry",
+  //     "Chemical Biology",
+  //     "Nucleic Acids",
+  //   ],
+  //   bio: "Expert in supramolecular chemistry and nucleic acid interactions.",
+  // },
+  // {
+  //   name: "Dhevalapally B. Ramachary",
+  //   affiliation: "University of Hyderabad, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organocatalysis",
+  //     "Asymmetric Synthesis",
+  //     "Green Chemistry",
+  //   ],
+  //   bio: "Leading researcher in organocatalysis and green synthetic methods.",
+  // },
+  // {
+  //   name: "Venkata Narayana Kalevaru",
+  //   affiliation: "LIKAT Rostock, Germany",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Heterogeneous Catalysis",
+  //     "Oxidation Chemistry",
+  //     "Industrial Chemistry",
+  //   ],
+  //   bio: "Expert in heterogeneous catalysis and industrial chemical processes.",
+  // },
+  // {
+  //   name: "Raghavan B. Sunoj",
+  //   affiliation: "IIT Bombay, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Computational Chemistry",
+  //     "Catalysis",
+  //     "Reaction Mechanisms",
+  //   ],
+  //   bio: "Leading researcher in computational chemistry and catalytic mechanisms.",
+  // },
+  // {
+  //   name: "Ganesh Venkataraman",
+  //   affiliation: "IIT Kharagpur, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organic Synthesis",
+  //     "Methodology Development",
+  //     "Natural Products",
+  //   ],
+  //   bio: "Expert in synthetic methodology and natural product chemistry.",
+  // },
+  // {
+  //   name: "Pintu Kumar Mandal",
+  //   affiliation: "CSIR-CDRI Lucknow, India",
+  //   title: "Principal Scientist",
+  //   researchAreas: [
+  //     "Medicinal Chemistry",
+  //     "Drug Discovery",
+  //     "Chemical Biology",
+  //   ],
+  //   bio: "Specialist in medicinal chemistry and drug discovery research.",
+  // },
+  // {
+  //   name: "Gopal Chandru Senadi",
+  //   affiliation: "SRM Institute, India",
+  //   title: "Professor",
+  //   researchAreas: ["Organic Synthesis", "Catalysis", "Green Chemistry"],
+  //   bio: "Expert in organic synthesis and sustainable chemical processes.",
+  // },
+  // {
+  //   name: "Alakesh Bisai",
+  //   affiliation: "IISER, Kolkata, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Natural Products",
+  //     "Total Synthesis",
+  //     "Medicinal Chemistry",
+  //   ],
+  //   bio: "Leading researcher in natural product total synthesis.",
+  // },
+  // {
+  //   name: "Dattatraya Dethe",
+  //   affiliation: "IIT, Kanpur, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Natural Products",
+  //     "Organic Synthesis",
+  //     "Methodology Development",
+  //   ],
+  //   bio: "Expert in natural product synthesis and synthetic methodology.",
+  // },
+  // {
+  //   name: "Mahiuddin Baidya",
+  //   affiliation: "IIT, Madras, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organocatalysis",
+  //     "Asymmetric Synthesis",
+  //     "C-H Activation",
+  //   ],
+  //   bio: "Specialist in organocatalysis and asymmetric transformation reactions.",
+  // },
+  // {
+  //   name: "Bhisma Kumar Patel",
+  //   affiliation: "IIT Guwahati, India",
+  //   title: "Professor",
+  //   researchAreas: ["Organic Synthesis", "Green Chemistry", "Catalysis"],
+  //   bio: "Expert in green chemistry and sustainable synthetic methods.",
+  // },
+  // {
+  //   name: "M. Christina White",
+  //   affiliation: "University of Illinois, USA",
+  //   title: "Professor",
+  //   researchAreas: ["C-H Activation", "Catalysis", "Synthetic Chemistry"],
+  //   bio: "Leading researcher in selective C-H functionalization and catalysis.",
+  // },
+  // {
+  //   name: "Pavel Mykhailiuk",
+  //   affiliation: "Enamine Ltd., Ukraine",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Medicinal Chemistry",
+  //     "Fluorine Chemistry",
+  //     "Drug Discovery",
+  //   ],
+  //   bio: "Expert in fluorine chemistry and medicinal chemistry applications.",
+  // },
+  // {
+  //   name: "Ch. Raji Reddy",
+  //   affiliation: "CSIR-IICT, India",
+  //   title: "Chief Scientist & Chair Department",
+  //   researchAreas: [
+  //     "Dearomatization Chemistry",
+  //     "N-Cyanamide Chemistry",
+  //     "Enyne-assisted annulation",
+  //   ],
+  //   bio: "Leading researcher in dearomatization chemistry, annulation reactions with Enyne assistance, and N-cyanamide chemistry.",
+  //   image: "/s44.webp",
+  // },
+  // {
+  //   name: "Takato Mitsudome",
+  //   affiliation: "Osaka University, Japan",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Heterogeneous Catalysis",
+  //     "Nanoparticles",
+  //     "Green Chemistry",
+  //   ],
+  //   bio: "Specialist in heterogeneous catalysis and nanomaterial chemistry.",
+  // },
+  // {
+  //   name: "Kuntal Manna",
+  //   affiliation: "IIT Delhi, India",
+  //   title: "Professor",
+  //   researchAreas: ["Materials Chemistry", "Porous Materials", "Catalysis"],
+  //   bio: "Expert in porous materials and heterogeneous catalysis.",
+  // },
+  // {
+  //   name: "Dimpy Kalia",
+  //   affiliation: "IISER Bhopal, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Chemical Biology",
+  //     "Bioorganic Chemistry",
+  //     "Drug Discovery",
+  //   ],
+  //   bio: "Leading researcher in chemical biology and bioorganic chemistry.",
+  // },
+  // {
+  //   name: "Jagadeesh Rajenahally",
+  //   affiliation: "LIKAT, Rostock, Germany",
+  //   title: "Professor",
+  //   researchAreas: ["Catalysis", "Nitrogen Chemistry", "Sustainable Chemistry"],
+  //   bio: "Expert in nitrogen fixation and sustainable catalytic processes.",
+  // },
+  // {
+  //   name: "Charles Gauthier",
+  //   affiliation: "INRS-UQAC, Canada",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Carbohydrate Chemistry",
+  //     "Glycobiology",
+  //     "Chemical Biology",
+  //   ],
+  //   bio: "Specialist in carbohydrate chemistry and glycobiological applications.",
+  // },
+  // {
+  //   name: "Shabana Khan",
+  //   affiliation: "IISER Pune, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Main Group Chemistry",
+  //     "Metal Free Catalysis",
+  //     "Ligand Catalysts",
+  //   ],
+  //   bio: "Expert in main group chemistry, metal-free catalyst development, and ligands in catalytic reactions.",
+  //   image: "/s43.webp",
+  // },
+  // {
+  //   name: "Amitava Das",
+  //   affiliation: "IISER Kolkata, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Supramolecular Chemistry",
+  //     "Materials Chemistry",
+  //     "Sensors",
+  //   ],
+  //   bio: "Expert in supramolecular chemistry and chemical sensors.",
+  // },
+  // {
+  //   name: "Balaraman Ekambaram",
+  //   affiliation: "IISER Tirupati, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Catalysis",
+  //     "Organometallic Chemistry",
+  //     "Sustainable Chemistry",
+  //   ],
+  //   bio: "Leading researcher in homogeneous catalysis and sustainable chemistry.",
+  // },
+  // {
+  //   name: "Aslam Shaikh",
+  //   affiliation: "IIT Ropar, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organic Synthesis",
+  //     "Medicinal Chemistry",
+  //     "Chemical Biology",
+  //   ],
+  //   bio: "Expert in organic synthesis and medicinal chemistry applications.",
+  // },
+  // {
+  //   name: "Srikrishna Bera",
+  //   affiliation: "IIT Tirupati, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Synthetic Methodologies",
+  //     "Molecular Editing",
+  //     "Medicinal Chemistry",
+  //   ],
+  //   bio: "Expert in cross-coupling reactions, radical-mediated methodologies, and molecular editing strategies for complex molecule synthesis.",
+  // },
+  // {
+  //   name: "Pankaj Chauhan",
+  //   affiliation: "IIT Jammu, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organocatalysis",
+  //     "Electrocatalysis",
+  //     "Photocatalysis",
+  //     "Cooperative catalysis",
+  //   ],
+  //   bio: "Expert in organocatalysis, electrocatalysis, photocatalysis, and cooperative catalysis.",
+  // },
+  // {
+  //   name: "Basker Sundararaju",
+  //   affiliation: "IIT Kanpur, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organic Synthesis",
+  //     "Ligand Design",
+  //     "Bond Functionalization",
+  //   ],
+  //   bio: "Expert in organic synthesis, ligand design and C-C or C-H bond functionalization.",
+  // },
+  // {
+  //   name: "Basudev Sahoo",
+  //   affiliation: "IISER Thiruvananthapuram, India",
+  //   title: "Professor",
+  //   researchAreas: ["Sustainable Synthesis", "Sustainable Catalysis"],
+  //   bio: "Expert in sustainable organic synthesis and catalysis.",
+  // },
+  // {
+  //   name: "Pazhamalai Anbarasan",
+  //   affiliation: "IIT Madras, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Organometallic Catalysis",
+  //     "Targeted Synthesis",
+  //     "Synergistic Catalysis",
+  //   ],
+  //   bio: "Expert in organometallic and synergistic catalysis and targeted synthesis.",
+  // },
+  // {
+  //   name: "Dongari Yadagiri",
+  //   affiliation: "IIT Roorkee, India",
+  //   title: "Professor",
+  //   researchAreas: ["Organic Synthesis", "Biological Synthesis"],
+  //   bio: "Expert in organic and biological synthesis.",
+  // },
+  // {
+  //   name: "Lisa Roy",
+  //   affiliation: "IIT Kharagpur, India",
+  //   title: "Professor",
+  //   researchAreas: ["Computational Chemistry", "Metalloenzymes", "Catalysts"],
+  //   bio: "Expert in computational chemistry, metalloenzymes, and catalysts.",
+  // },
+  // {
+  //   name: "Rajarshi Samanta",
+  //   affiliation: "IIT Kharagpur, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Transition Metal Catalysts",
+  //     "Bioactive Synthesis",
+  //     "Heterocyclic Chemistry",
+  //   ],
+  //   bio: "Expert in transition metal catalysis and bioactive molecule synthesis.",
+  // },
+  // {
+  //   name: "Shikha Gandhi",
+  //   affiliation: "IISER Berhampur, India",
+  //   title: "Professor",
+  //   researchAreas: ["Enantioselective Catalysis", "Asymmetric Catalysis"],
+  //   bio: "Expert in enantioselective and asymmetric catalysis, and using them to provide practical solutions.",
+  // },
+  // {
+  //   name: "Dr. Sandip Murarka",
+  //   affiliation: "IIT Jodhpur, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Photoredox Catalysis",
+  //     "Asymmetric Catalysis",
+  //     "Medicinal Chemistry",
+  //   ],
+  //   bio: "Expert in photoredox catalysis, asymmetric catalysis, and medicinal chemistry.",
+  // },
+  // {
+  //   name: "Dr. Rambabu Chegondi",
+  //   affiliation: "CSIR-IICT, Hyderabad, India",
+  //   title: "Chief Scientist",
+  //   researchAreas: [
+  //     "Enantio- and Diastereoselective Desymmetrization Methods",
+  //     "Transition-Metal Catalyzed Decarboxylative Cross-Couplings",
+  //     "Total Synthesis of Bio-Active Natural Products",
+  //   ],
+  //   bio: "Expert in enantio- and diastereoselective desymmetrization methods, transition-metal catalyzed decarboxylative cross-couplings, and total synthesis of bio-active natural products.",
+  //   image: "/s45.webp",
+  // },
+  // {
+  //   name: "Dr. Joyram Guin",
+  //   affiliation: "IACS Kolkata, India",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Radical Processes",
+  //     "transition metal catalysis",
+  //     "Organocatalysis",
+  //   ],
+  //   bio: "Expert in radical processes, transition metal catalysis, and organocatalysis.",
+  // },
+  // {
+  //   name: "Dr. Valentin Wittmann",
+  //   affiliation: "University of Konstanz",
+  //   title: "Professor",
+  //   researchAreas: [
+  //     "Carbohydrate-Protein Interactions",
+  //     "Multivalent Interactions",
+  //     "Glycopeptides",
+  //   ],
+  //   bio: "Expert in carbohydrate-protein interactions, multivalent interactions, and glycopeptides.",
+  // },
 ];
 
 // Track manually assigned images
@@ -618,8 +618,20 @@ export default function SpeakersPage() {
             ))}
           </div>
         </section>
-
+        {/* Announcement */}
+      <section className="bg-light-bg py-8 px-4">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-2xl md:text-3xl font-sansation font-bold text-dark-primary mb-3">
+            Faculty & Student Abstracts
+          </h2>
+          <p className="text-lg font-roboto text-gray-600">
+            To Be Announced
+          </p>
+        </div>
+      </section>
+      
         {/* Faculty Abstracts */}
+        {/*
         <section className="mt-16">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">
@@ -644,8 +656,10 @@ export default function SpeakersPage() {
             </div>
           </div>
         </section>
-
+      */}
+      
         {/* Student Abstracts */}
+        {/*
         <section className="mt-16">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-sansation font-bold text-dark-primary mb-4">
@@ -670,12 +684,12 @@ export default function SpeakersPage() {
             </div>
           </div>
         </section>
-
+      */}
         {/* Call for Speakers */}
         <section className="mt-16 bg-light-bg p-8 rounded-lg">
           <div className="text-center">
             <h3 className="text-2xl font-sansation font-bold text-dark-primary mb-4">
-              Interested in Speaking at ChemSpirit 2025?
+              Interested in Speaking at ChemSpirit 2027 ?
             </h3>
             <p className="text-lg font-roboto text-gray-700 mb-6 max-w-2xl mx-auto">
               We welcome proposals from researchers who would like to share

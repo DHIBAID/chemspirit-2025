@@ -25,7 +25,7 @@ export default function RegistrationPage() {
             Registration
           </h1>
           <p className="text-xl font-roboto opacity-90 max-w-3xl mx-auto">
-            Join us at ChemSpirit 2025 - Register now to secure your place
+            Join us at ChemSpirit 2027 - Register now to secure your place
           </p>
         </div>
       </section>
@@ -37,12 +37,12 @@ export default function RegistrationPage() {
             Registration and Abstract Submission Open
           </h2>
           <p className="text-lg font-roboto mb-2">
-            Join ChemSpirit 2025: Open to all students, faculty members, and
+            Join ChemSpirit 2027: Open to all students, faculty members, and
             industry persons.
           </p>
           <p className="text-lg font-roboto font-bold">
             All participants must complete the registration process. <br />
-            Last Date for Registration and Abstract Submission: October 31, 2025
+            Last Date for Registration and Abstract Submission: October 31, 2027
           </p>
         </div>
 
@@ -53,7 +53,6 @@ export default function RegistrationPage() {
               Registration Categories
             </h2>
             <p className="mb-4">
-              *All costs are exclusive of GST.
               <br />
               Registration fees is not refundable.
             </p>
@@ -71,9 +70,9 @@ export default function RegistrationPage() {
               </CardHeader>
               <CardContent className="text-center">
                 <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
-                  ₹ 10,000
+                  ₹ 20,000
                 </div>
-                <p className="text-sm font-roboto text-gray-600 mb-2">
+                 {/* <p className="text-sm font-roboto text-gray-600 mb-2">
                   Without accommodation
                 </p>
                 <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
@@ -81,7 +80,7 @@ export default function RegistrationPage() {
                 </div>
                 <p className="text-sm font-roboto text-gray-600 mb-4">
                   With accommodation
-                </p>
+                </p> */}
               </CardContent>
             </Card>
 
@@ -95,18 +94,20 @@ export default function RegistrationPage() {
                 </Badge>
               </CardHeader>
               <CardContent className="text-center">
-                <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
-                  ₹ 2,000
-                </div>
-                <p className="text-sm font-roboto text-gray-600 mb-4">
-                  Without accommodation
-                </p>
-                <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
-                  ₹ 5,000
-                </div>
                 <p className="text-sm font-roboto text-gray-600 mb-2">
-                  With accommodation
+                  For IITH Students
                 </p>
+                <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
+                  ₹ 3,000
+                </div>
+                 <p className="text-sm font-roboto text-gray-600 mb-4">
+                  For Other Students
+                </p>
+                <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
+                  ₹ 8,000
+                </div>
+               
+                
               </CardContent>
             </Card>
 
@@ -121,9 +122,9 @@ export default function RegistrationPage() {
               </CardHeader>
               <CardContent className="text-center">
                 <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
-                  ₹ 15,000
+                  ₹ 25,000
                 </div>
-                <p className="text-sm font-roboto text-gray-600 mb-2">
+                {/* <p className="text-sm font-roboto text-gray-600 mb-2">
                   Without accommodation
                 </p>
                 <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
@@ -131,7 +132,7 @@ export default function RegistrationPage() {
                 </div>
                 <p className="text-sm font-roboto text-gray-600 mb-4">
                   With accommodation
-                </p>
+                </p> */}
               </CardContent>
             </Card>
 
@@ -143,12 +144,18 @@ export default function RegistrationPage() {
                 <Badge className="bg-gray-600 text-white mx-auto">Global</Badge>
               </CardHeader>
               <CardContent className="text-center">
+              {/* <p className="text-sm font-roboto text-gray-600 mb-4">
+                  For Students
+                </p> */}
                 <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
                   $500 (USD)
                 </div>
-                <p className="text-sm font-roboto text-gray-600 mb-4">
-                  With accommodation
+              {/* <p className="text-sm font-roboto text-gray-600 mb-4">
+                  For Faculty
                 </p>
+              <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
+                  $500 (USD)
+                </div> */}
               </CardContent>
             </Card>
 
@@ -163,7 +170,7 @@ export default function RegistrationPage() {
               </CardHeader>
               <CardContent className="text-center">
                 <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
-                  ₹ 2,500
+                  ₹ 3,000
                 </div>
                 <p className="text-sm font-roboto text-gray-600 mb-4">
                   Per person
@@ -171,7 +178,7 @@ export default function RegistrationPage() {
               </CardContent>
             </Card>
 
-            <Card className="bg-white shadow-lg hover:shadow-xl transition-shadow w-full max-w-xs">
+            {/* <Card className="bg-white shadow-lg hover:shadow-xl transition-shadow w-full max-w-xs">
               <CardHeader className="text-center pb-4">
                 <CardTitle className="text-lg font-sansation text-dark-primary">
                   Accompanying Persons
@@ -188,7 +195,7 @@ export default function RegistrationPage() {
                   Includes meals and conference access
                 </p>
               </CardContent>
-            </Card>
+            </Card> */}
           </div>
         </section>
 
@@ -236,7 +243,7 @@ export default function RegistrationPage() {
                   Pay the registration fee through secure online payment. <br />
                   <span className="block h-2"></span>
                   <a
-                    href="https://payments.billdesk.com/bdcollect/bd/iitof/17682"
+                    href="https://payments.billdesk.com/bdcollect/bd/iitof/20029"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-brand-primary transition-colors underline inline-flex items-center gap-1"

@@ -54,7 +54,7 @@ export default function HomePage() {
             <div className="animate-slide-up">
               <p className="responsive-text-base font-roboto text-gray-700 leading-relaxed mb-6">
                 The Conference on Current and Future Trends in Chemical
-                Synthesis 2025 is a prestigious forum for researchers and
+                Synthesis 2027 is a prestigious forum for researchers and
                 scientists from different parts of the world to highlight the
                 pivotal role of synthetic chemistry in the near future.
               </p>
@@ -205,7 +205,7 @@ export default function HomePage() {
             <Card>
               <CardContent className="p-6 text-center">
                 <div className="text-3xl font-sansation font-bold text-brand-primary mb-2">
-                  25+
+                  30+
                 </div>
                 <div className="text-sm font-roboto text-gray-600">
                   Faculty Members

@@ -26,7 +26,7 @@ export default function Navigation() {
     { href: "/speakers", label: "Speakers" },
     { href: "/registration", label: "Registration" },
     { href: "/schedule", label: "Schedule" },
-    /* { href: "/archive", label: "Archive" },*/
+     { href: "/archive", label: "Archive" },
 
   ];
 

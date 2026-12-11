@@ -23,7 +23,7 @@ export default function SchedulePage() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         {/* Schedule Notice */}
-        <div className="bg-brand-primary text-white p-6 rounded-lg mb-12 text-center">
+        {/* <div className="bg-brand-primary text-white p-6 rounded-lg mb-12 text-center">
           <h2 className="text-2xl font-sansation font-bold mb-2">
             Conference Schedule
           </h2>
@@ -41,7 +41,7 @@ export default function SchedulePage() {
               title="Conference Schedule"
             ></iframe>
           </p>
-        </div>
+        </div> */}
 
         {/* Venue Information */}
         <section>
