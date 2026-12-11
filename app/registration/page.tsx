@@ -148,7 +148,7 @@ export default function RegistrationPage() {
                   For Students
                 </p> */}
                 <div className="text-2xl font-sansation font-bold text-brand-primary mb-2">
-                  $500 (USD)
+                  $400 (USD)
                 </div>
               {/* <p className="text-sm font-roboto text-gray-600 mb-4">
                   For Faculty

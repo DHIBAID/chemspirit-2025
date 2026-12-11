@@ -119,13 +119,12 @@ export default function HomePage() {
                   <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                   <span>Green Synthesis</span>
                 </li>
-                {/* <li className="flex items-start space-x-3">
+                <li className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                   <span>
-                    Scientific exchange and innovative approaches in chemical
-                    research
+                   Origin of life and system chmeistry
                   </span>
-                </li> */}
+                </li>
               </ul>
             </div>
           </div>
