@@ -12,9 +12,9 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: "ChemSpirit 2025 - International Chemistry Conference",
+  title: "ChemSpirit 2027 - International Chemistry Conference",
   description:
-    "Join us at ChemSpirit 2025, an international chemistry conference at IIT Hyderabad featuring cutting-edge research, renowned speakers, and networking opportunities.",
+    "Join us at ChemSpirit 2027, an international chemistry conference at IIT Hyderabad featuring cutting-edge research, renowned speakers, and networking opportunities.",
   keywords:
     "chemistry conference, international conference, IIT Hyderabad, chemical research, academic conference",
   authors: [{ name: "Department of Chemistry, IIT Hyderabad" }],
@@ -26,18 +26,18 @@ export const metadata: Metadata = {
     apple: "/favicon.png",
   },
   openGraph: {
-    title: "ChemSpirit 2025 - International Chemistry Conference",
+    title: "ChemSpirit 2027 - International Chemistry Conference",
     description:
-      "Join us at ChemSpirit 2025, an international chemistry conference at IIT Hyderabad",
+      "Join us at ChemSpirit 2027, an international chemistry conference at IIT Hyderabad",
     type: "website",
     locale: "en_US",
-    siteName: "ChemSpirit 2025",
+    siteName: "ChemSpirit 2027",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ChemSpirit 2025 - International Chemistry Conference",
+    title: "ChemSpirit 2027 - International Chemistry Conference",
     description:
-      "Join us at ChemSpirit 2025, an international chemistry conference at IIT Hyderabad",
+      "Join us at ChemSpirit 2027, an international chemistry conference at IIT Hyderabad",
   },
   robots: {
     index: true,

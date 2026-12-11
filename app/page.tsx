@@ -25,10 +25,10 @@ export default function HomePage() {
             Current & Future Trends in Chemical Sciences
           </h1>
           <h2 className="responsive-text-4xl md:text-6xl font-sansation font-bold mb-6 animate-slide-up text-[#198cc4]">
-            2025
+            2027
           </h2>
           <p className="responsive-text-xl md:text-3xl font-roboto mb-4 animate-slide-up text-white">
-            17 - 19 November
+            19 - 21 November
           </p>
           <p className="responsive-text-lg md:text-2xl font-roboto mb-8 animate-slide-up text-[#f8f8f8]">
             IIT Hyderabad
