@@ -42,7 +42,7 @@ export default function RegistrationPage() {
           </p>
           <p className="text-lg font-roboto font-bold">
             All participants must complete the registration process. <br />
-            Last Date for Registration and Abstract Submission: October 31, 2027
+            Last Date for Registration and Abstract Submission: April 30, 2027
           </p>
         </div>
 
