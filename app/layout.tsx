@@ -12,7 +12,7 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: "ChemSpirit 2027 - International Chemistry Conference",
+  title: "ChemSpirit 2025 - International Chemistry Conference",
   description:
     "Join us at ChemSpirit 2027, an international chemistry conference at IIT Hyderabad featuring cutting-edge research, renowned speakers, and networking opportunities.",
   keywords:
