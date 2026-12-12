@@ -11,10 +11,21 @@ const roboto = Roboto({
   variable: "--font-roboto",
 });
 
-export const metadata: Metadata = {
-  title: "ChemSpirit 2027 - International Chemistry Conference",
+export const metadata: Metadata = {metadataBase: new URL("https://www.chemspirit.com"),
+
+  title: {
+    absolute: "ChemSpirit 2027 - International Chemistry Conference",
+  },
+
   description:
     "Join us at ChemSpirit 2027, an international chemistry conference at IIT Hyderabad featuring cutting-edge research, renowned speakers, and networking opportunities.",
+
+  alternates: {
+    canonical: "/",
+  },
+  // title: "ChemSpirit 2027 - International Chemistry Conference",
+  // description:
+  //   "Join us at ChemSpirit 2027, an international chemistry conference at IIT Hyderabad featuring cutting-edge research, renowned speakers, and networking opportunities.",
   keywords:
     "chemistry conference, international conference, IIT Hyderabad, chemical research, academic conference",
   authors: [{ name: "Department of Chemistry, IIT Hyderabad" }],
