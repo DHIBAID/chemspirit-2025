@@ -123,7 +123,7 @@ const scientificAdvisory: CommitteeMember[] = [
   {
     name: "Prof. Alexei V. Demchenko",
     designation: "Professor",
-    affiliation: "University of Missouri–St. Louis, USA",
+    affiliation: "Saint Louis University, USA",
   },
   {
     name: "Prof. Debabrata Maiti",
