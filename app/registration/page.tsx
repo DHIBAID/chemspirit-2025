@@ -217,7 +217,7 @@ export default function RegistrationPage() {
                 </div>
                 <h3 className="text-lg font-sansation font-bold text-dark-primary mb-2">
                   <a
-                    href="https://docs.google.com/forms/d/e/1FAIpQLSe0RGyFJHX0_5rsJhcYEj-mmpmusSEiu8bllMUuRJ-H3sgw3g/viewform?usp=dialog"
+                    href="https://docs.google.com/forms/d/e/1FAIpQLSd3Hc9o1EEdOT8nKJeBvxLml09l5XDbP9czoqAjysRokN_lXQ/viewform"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-brand-primary transition-colors underline inline-flex items-center gap-1"
