@@ -639,7 +639,7 @@ export default function SpeakersPage() {
             </a>
             <div className="bg-white rounded">
               <iframe
-                src="/faculty_abstracts.pdf"
+                src="/2026/faculty_abstracts.pdf"
                 className="w-full h-[600px] border-0"
                 title="Faculty Abstracts"
               ></iframe>
@@ -665,7 +665,7 @@ export default function SpeakersPage() {
             </a>
             <div className="bg-white rounded">
               <iframe
-                src="/student_abstracts.pdf"
+                src="/2026/student_abstracts.pdf"
                 className="w-full h-[600px] border-0"
                 title="Student Abstracts"
               ></iframe>
