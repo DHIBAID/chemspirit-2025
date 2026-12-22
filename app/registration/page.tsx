@@ -62,7 +62,7 @@ export default function RegistrationPage() {
             <Card className="bg-white shadow-lg hover:shadow-xl transition-shadow w-full max-w-xs">
               <CardHeader className="text-center pb-4">
                 <CardTitle className="text-lg font-sansation text-dark-primary">
-                  Faculty/Scientists
+                  Invited Faculty/Scientists
                 </CardTitle>
                 <Badge className="bg-brand-primary text-white mx-auto">
                   Professional

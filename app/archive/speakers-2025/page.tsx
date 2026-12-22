@@ -503,7 +503,8 @@ invitedSpeakers.forEach((speaker) => {
     while (manualImages.has(`/s${i}.webp`)) {
       i += 1;
     }
-    speaker.image = `/s${i}.webp`;
+    // speaker.image = `/s${i}.webp`;
+    speaker.image = `/2026/s${i}.webp`;
     i += 1;
   }
 });
@@ -529,7 +530,8 @@ function SpeakerCard({
               className={`${
                 isKeynote ? "w-32 h-32" : "w-24 h-24"
               } rounded-full object-cover border-4 border-light-accent mx-auto md:mx-0`}
-              src={speaker.image || "/s1.webp"}
+              // src={speaker.image || "/s1.webp"}
+              src={speaker.image || "/2026/s1.webp"}
               width={isKeynote ? 128 : 96}
               height={isKeynote ? 128 : 96}
               priority={false}
