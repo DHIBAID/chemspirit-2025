@@ -41,7 +41,7 @@ export default function Navigation() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3 group">
             <Image
-              src="/logo.png"
+              src="/2027/logo.png"
               alt="ChemSpirit 2025 Logo"
               width={125}
               height={40}
