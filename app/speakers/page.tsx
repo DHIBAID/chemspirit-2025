@@ -15,151 +15,222 @@ interface Speaker {
 
 const invitedSpeakers: Speaker[] = [
   {
+    name: "Debabrata Maiti",
+    affiliation: "IIT Bombay, India",
+    //title: "Professor",
+    researchAreas: ["C-H Activation", "Catalysis", "Synthetic Methodology"],
+    bio: "Leading researcher in C-H activation and synthetic methodology.",
+    image: "/2027/Debabrata_Maiti.webp",
+  },
+  {
     name: "M. Carmen Galan",
     affiliation: "University of Bristol, UK",
-    title: "Professor",
+    //title: "Professor",
     researchAreas: [
       "Carbohydrate Chemistry",
       "Chemical Biology",
       "Glycobiology",
     ],
     bio: "Expert in carbohydrate chemistry and chemical biology applications.",
-  },
-  {
-    name: "Alexei V. Demchenko",
-    affiliation: "Saint Louis University, USA",
-    title: "Professor",
-    researchAreas: [
-      "Carbohydrate Chemistry",
-      "Glycosylation",
-      "Synthetic Chemistry",
-    ],
-    bio: "Leading researcher in carbohydrate synthesis and glycosylation reactions.",
+    image: "/2027/Carmen.webp",
   },
   {
     name: "Buddhadeb Chattopadhyay",
     affiliation: "IISER Pune, India",
-    title: "Professor",
+    //title: "Professor",
     researchAreas: [
       "Organic Synthesis",
       "C-H Activation",
       "Medicinal Chemistry",
     ],
     bio: "Expert in C-H activation and synthetic methodology development.",
+    image: "/2027/Buddhadeb_Chattopadhyay.webp",
+  },
+  {
+    name: "Hiromune Ando",
+    affiliation: "  Gifu University , Japan",
+    //title: "Professor ",
+    researchAreas: ["α-Selective Sialylation/Galactosylation", " DTBS Effect", "Glucosyl Ceramide Cassette Approach"],
+    bio: "Expert in chemically synthesizing of glycans and it's applications",
+    image: "/2027/Hiromune_Ando.webp",
   },
   {
     name: "Akkattu Biju",
     affiliation: "IISc Bangalore, India",
-    title: "Professor",
+    //title: "Professor",
     researchAreas: [
       "Organic Synthesis",
       "N-Heterocyclic Carbenes",
       "Catalysis",
     ],
     bio: "Specialist in N-heterocyclic carbene catalysis and organic synthesis.",
+    image: "/2027/Akkattu_Biju.webp",
   },
   {
-    name: "Debabrata Maiti",
+    name: "Suvern Kulkarni",
     affiliation: "IIT Bombay, India",
-    title: "Professor",
-    researchAreas: ["C-H Activation", "Catalysis", "Synthetic Methodology"],
-    bio: "Leading researcher in C-H activation and synthetic methodology.",
+    //title: "Professor",
+    researchAreas: ["Bacterial Glycoconjugates", "Glycolipids & Oligosaccharides", "C-glycoside"],
+    bio: "Expert in synthesis of biologically important carbohydrates",
+    image: "/2027/Suvern_Kulkarni.webp",
+  },
+  {
+    name: "Alexei V. Demchenko",
+    affiliation: "Saint Louis University, USA",
+    //title: "Professor",
+    researchAreas: [
+      "Carbohydrate Chemistry",
+      "Glycosylation",
+      "Synthetic Chemistry",
+    ],
+    bio: "Leading researcher in carbohydrate synthesis and glycosylation reactions.",
+    image: "/2027/Alexei_V_Demchenko.webp",
+  },
+  {
+    name: "Garima Jindal",
+    affiliation: "IISc Bangalore, India",
+    //title: "Associate Professor",
+    researchAreas: ["Computational Chemistry" ,"LLMs and Generative AI for Chemistry", "Transition Metal Catalysis", "Photocatalysis"],
+    bio: "Expert in mechanistic investigation of small molecule catalysis and enzyme catalysis",
+    image: "/2027/Garima_Jindal.webp",
   },
   {
     name: "Takato Mitsudome",
     affiliation: "Osaka University, Japan",
-    title: "Professor",
+    //title: "Professor",
     researchAreas: [
       "Heterogeneous Catalysis",
       "Nanoparticles",
       "Green Chemistry",
     ],
     bio: "Specialist in heterogeneous catalysis and nanomaterial chemistry.",
-  },
-  {
-    name: "Kuntal Manna",
-    affiliation: "IIT Delhi, India",
-    title: "Professor",
-    researchAreas: ["Materials Chemistry", "Porous Materials", "Catalysis"],
-    bio: "Expert in porous materials and heterogeneous catalysis.",
+    image: "/2027/Takato_Mitsudome.webp",
   },
   {
     name: "Lisa Roy",
     affiliation: "IIT Kharagpur, India",
-    title: "Professor",
+    //title: "Professor",
     researchAreas: ["Computational Chemistry", "Metalloenzymes", "Catalysts"],
     bio: "Expert in computational chemistry, metalloenzymes, and catalysts.",
+    image: "/2027/Lisa_Roy.webp",
   },
   {
-    name: "Suvern Kulkarni",
-    affiliation: "IIT Bombay, India",
-    title: "Professor",
-    researchAreas: ["Bacterial Glycoconjugates", "Glycolipids & Oligosaccharides", "C-glycoside"],
-    bio: "Expert in synthesis of biologically important carbohydrates",
+    name: "Sebastian Wohlrab",
+    affiliation: "LIKAT , Germany",
+    //title: "Sr. Scientist and Assistant Professor ",
+    researchAreas: ["Materials and membranes for selective adsorption", "Membrane reactors for CO2-hydrogenations", "modelling of material properties"],
+    bio: "Expert in Inorganic Functional Materials",
+    image: "/2027/Sebastian_Wohlrab.webp",
   },
   {
-    name: "Garima Jindal",
-    affiliation: "IISc Bangalore, India",
-    title: "Associate Professor",
-    researchAreas: ["Computational Chemistry" ,"LLMs and Generative AI for Chemistry", "Transition Metal Catalysis", "Photocatalysis"],
-    bio: "Expert in mechanistic investigation of small molecule catalysis and enzyme catalysis",
+    name: "Anindita Das",
+    affiliation: "IACS , India",
+    //title: "Sr. Scientist and Assistant Professor ",
+    researchAreas: ["Programming polymer folding ", "Crystallization driven polymer assembly", "Stimuli responsive biodegradable polymers"],
+    bio: "Expert in nterface of polymer, supramolecular and organic chemistry.",
+    image: "/2027/Anindita_Das.webp",
   },
   {
     name: "Samik Nanda",
     affiliation: "IIT Kharagpur, India",
-    title: "Professor",
+    //title: "Professor",
     researchAreas: ["Isocoumarin" ,"Natural Products", "DHICs", "alkylidenebutenolide"],
     bio: "Expert in Total Synthesis of Complex Natural Products",
+    image: "/2027/Samik_Nanda.webp",
   },
-   {
+  {
     name: "Nilanjana Majumdar",
     affiliation: "CSIR-National Chemical Laboratory (NCL), India",
-    title: "Principal Scientist ",
+    //title: "Principal Scientist ",
     researchAreas: ["Asymmetric Catalysts" ,"Transition Metal Catalysis", "Total Synthesis"],
     bio: "Expert in methodology development especially asymmetric strategies and drug discovery.",
+    image: "/2027/Nilanjana_Majumdar.webp",
+  },
+  {
+    name: "Kuntal Manna",
+    affiliation: "IIT Delhi, India",
+    //title: "Professor",
+    researchAreas: ["Materials Chemistry", "Porous Materials", "Catalysis"],
+    bio: "Expert in porous materials and heterogeneous catalysis.",
+    image: "/2027/Kuntal_Manna.webp",
+  },
+  {
+    name: "Santanu Mukherjee",
+    affiliation: "IISc Bangalore, India",
+    //title: "Professor",
+    researchAreas: [
+      "Organocatalysis",
+      "Asymmetric Synthesis",
+      "Methodology Development",
+    ],
+    bio: "Leading researcher in organocatalysis and asymmetric synthesis.",
+    image: "/2027/Santanu_Mukherjee.webp",
+  },
+  {
+    name: "Srinivas Hota",
+    affiliation: "IISER Pune, India",
+    //title: "Sr. Scientist and Assistant Professor ",
+    researchAreas: ["Oligosaccharides", "Development of Probes for Materials and Biology"],
+    bio: "Expert in Gold-catalyzed Glycosidation",
+    image: "/2027/Srinivas_Hota.webp",
   },
   {
     name: "Iti Gupta ",
     affiliation: "IIT Gandhinagar, India",
-    title: "Professor ",
-    researchAreas: ["Metal Dipyrrinato Complexes" ,"Photo-Dynamic Therapy of Cancer", "TPhoto-Redox Catalysts","Bio-imaging BODIPYs"],
+    //title: "Professor ",
+    researchAreas: ["Metal Dipyrrinato Complexes", "Photo-Dynamic Therapy of Cancer", "TPhoto-Redox Catalysts", "Bio-imaging BODIPYs"],
     bio: "Expert in Photocatalysis/Photo-redox and Photodynamic Therapy/Bio imgaing",
+    image: "/2027/Iti_Gupta.webp",
   },
   {
     name: "Akhila Sahoo ",
     affiliation: "Unversity of Hyderabad , India",
-    title: "Professor ",
-    researchAreas: ["Activation and Functionalization of Inert C-H Bonds" ,"Cross-Coupling Reactions"],
+    //title: "Professor ",
+    researchAreas: ["Activation and Functionalization of Inert C-H Bonds", "Cross-Coupling Reactions"],
     bio: "Expert in Transition-Metal Catalyzed Organic Transformations",
+    image: "/2027/Akhila_Sahoo.webp",
   },
   {
     name: "Jola Pospech",
     affiliation: " Saarland University , Germany",
-    title: "Professor ",
-    researchAreas: ["Stereoselective Difunctionalization" ,"Organocatalytic", "Direct functionalization reactions by C−H binding"],
+    //title: "Professor ",
+    researchAreas: ["Stereoselective Difunctionalization", "Organocatalytic", "Direct functionalization reactions by C−H binding"],
     bio: "Expert in catalytic functionalization of organic compounds",
+    image: "/2027/Jola_Pospech.webp",
   },
   {
     name: "Manmohan Kapur",
     affiliation: " IISER Bhopal , India",
-    title: "Professor ",
-    researchAreas: ["Transition metal catalysis in C-H and C-C bond functionalizations" ," anti-mycobacterial agents"],
+    //title: "Professor ",
+    researchAreas: ["Transition metal catalysis in C-H and C-C bond functionalizations", " anti-mycobacterial agents"],
     bio: "Expert in development of new synthetic avenues towards the total synthesis of biologically-relevant organic molecules",
+    image: "/2027/Manmohan_Kapur.webp",
   },
   {
     name: "Shilpi Khuswa",
     affiliation: "  CSIR-CSMCRI , India",
-    title: "Sr. Scientist and Assistant Professor ",
-    researchAreas: ["Material Design" ," Supramolecular Self-Assmblies","Polymeric Self-assemblies"],
+    //title: "Sr. Scientist and Assistant Professor ",
+    researchAreas: ["Material Design", " Supramolecular Self-Assmblies", "Polymeric Self-assemblies"],
     bio: "Expert in design and develop function specific self-assembled materials",
+    image: "/2027/Shilpi_Khuswa.webp",
   },
   {
-    name: "Hiromune Ando",
-    affiliation: "  Gifu University , Japan",
-    title: "Professor ",
-    researchAreas: ["α-Selective Sialylation/Galactosylation" ," DTBS Effect","Glucosyl Ceramide Cassette Approach"],
-    bio: "Expert in chemically synthesizing of glycans and it's applications",
+    name: "Dibyendu Das",
+    affiliation: " IISER Kolkata , India",
+    //title: "Sr. Scientist and Assistant Professor ",
+    researchAreas: ["Catalytic Amyloids", " Dynamic Self-Assembly", "Minimal Metabolic Networks"],
+    bio: "Expert in systems chemistry and bio-inspired catalysis, specifically focusing on self-assembling cross-β amyloid architectures as primitive enzyme models to drive diverse biochemical transformations.",
+    image: "/2027/Dibyendu_Das.webp",
   },
+  {
+    name: "Amreen Kaur Bains",
+    affiliation: "IIT Jodhpur , India",
+    //title: "Sr. Scientist and Assistant Professor ",
+    researchAreas: ["Red/NIR-Light-Driven Photoredox Catalysis", " Mechanochemical Synthesis", "Sustainable Chemical Transformations"],
+    bio: "Expert in engineering catalysts for sustainable synthesis",
+    image: "/2027/Amreen_Kaur_Bains.webp",
+  },
+
   // {
   //   name: "Pawel Dydio",
   //   affiliation: "University of Cambridge, UK",
@@ -548,18 +619,18 @@ const manualImages = new Set(
     .map((speaker) => speaker.image)
 );
 
-let i = 1;
-invitedSpeakers.forEach((speaker) => {
-  if (speaker.image == null) {
-    // Find next available default image
-    while (manualImages.has(`/s${i}.webp`)) {
-      i += 1;
-    }
-    // speaker.image = `/s${i}.webp`;
-    speaker.image = `/2027/s${i}.webp`;
-    i += 1;
-  }
-});
+// let i = 1;
+// invitedSpeakers.forEach((speaker) => {
+//   if (speaker.image == null) {
+//     // Find next available default image
+//     while (manualImages.has(`/s${i}.webp`)) {
+//       i += 1;
+//     }
+//     // speaker.image = `/s${i}.webp`;
+//     speaker.image = `/2027/s${i}.webp`;
+//     i += 1;
+//   }
+// });
 
 function SpeakerCard({
   speaker,
