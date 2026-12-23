@@ -264,7 +264,7 @@ const invitedSpeakers: Speaker[] = [
       "Enyne-assisted annulation",
     ],
     bio: "Leading researcher in dearomatization chemistry, annulation reactions with Enyne assistance, and N-cyanamide chemistry.",
-    image: "/s44.webp",
+    image: "/2026/s44.webp",
   },
   {
     name: "Takato Mitsudome",
@@ -323,7 +323,7 @@ const invitedSpeakers: Speaker[] = [
       "Ligand Catalysts",
     ],
     bio: "Expert in main group chemistry, metal-free catalyst development, and ligands in catalytic reactions.",
-    image: "/s43.webp",
+    image: "/2026/s43.webp",
   },
   {
     name: "Amitava Das",
@@ -463,7 +463,7 @@ const invitedSpeakers: Speaker[] = [
       "Total Synthesis of Bio-Active Natural Products",
     ],
     bio: "Expert in enantio- and diastereoselective desymmetrization methods, transition-metal catalyzed decarboxylative cross-couplings, and total synthesis of bio-active natural products.",
-    image: "/s45.webp",
+    image: "/2026/s45.webp",
   },
   {
     name: "Dr. Joyram Guin",
@@ -475,6 +475,7 @@ const invitedSpeakers: Speaker[] = [
       "Organocatalysis",
     ],
     bio: "Expert in radical processes, transition metal catalysis, and organocatalysis.",
+    image: "/2026/s46.webp",
   },
   {
     name: "Dr. Valentin Wittmann",
@@ -486,6 +487,7 @@ const invitedSpeakers: Speaker[] = [
       "Glycopeptides",
     ],
     bio: "Expert in carbohydrate-protein interactions, multivalent interactions, and glycopeptides.",
+    image: "/2026/s47.webp",
   },
 ];
 
