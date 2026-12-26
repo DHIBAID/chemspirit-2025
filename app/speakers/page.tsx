@@ -230,7 +230,14 @@ const invitedSpeakers: Speaker[] = [
     bio: "Expert in engineering catalysts for sustainable synthesis",
     image: "/2027/Amreen_Kaur_Bains.webp",
   },
-
+  {
+    name: "Deepti Kalsi",
+    affiliation: "IIT Bombay , India",
+    //title: "Sr. Scientist and Assistant Professor ",
+    researchAreas: ["Surface Organometallic Chemistry", " Photocatalysis", "Tandem Catalysis"],
+    bio: "Expert in finding novel catalytic systems for the synthesis of fine chemicals in a realm of green and sustainable approaches",
+    image: "/2027/Deepti_Kalsi.webp",
+  },
   // {
   //   name: "Pawel Dydio",
   //   affiliation: "University of Cambridge, UK",
