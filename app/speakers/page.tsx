@@ -67,7 +67,7 @@ const invitedSpeakers: Speaker[] = [
     image: "/2027/Akkattu_Biju.webp",
   },
   {
-    name: "Suvern Kulkarni",
+    name: "Suvarn Kulkarni",
     affiliation: "IIT Bombay, India",
     //title: "Professor",
     researchAreas: ["Bacterial Glycoconjugates", "Glycolipids & Oligosaccharides", "C-glycoside"],
@@ -167,7 +167,7 @@ const invitedSpeakers: Speaker[] = [
     image: "/2027/Santanu_Mukherjee.webp",
   },
   {
-    name: "Srinivas Hota",
+    name: "Srinivas Hotha",
     affiliation: "IISER Pune, India",
     //title: "Sr. Scientist and Assistant Professor ",
     researchAreas: ["Oligosaccharides", "Development of Probes for Materials and Biology"],
