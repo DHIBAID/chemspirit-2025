@@ -238,6 +238,22 @@ const invitedSpeakers: Speaker[] = [
     bio: "Expert in finding novel catalytic systems for the synthesis of fine chemicals in a realm of green and sustainable approaches",
     image: "/2027/Deepti_Kalsi.webp",
   },
+   {
+    name: "Madhurima Jana",
+    affiliation: "NIT Rourkela , India",
+    //title: "Sr. Scientist and Assistant Professor ",
+    researchAreas: ["Molecular Dynamics", "Quantum Mechanical Tools", " Enhanced Sampling Techniques,"],
+    bio: "Expert in modeling biomolecules/materials in the solution phase",
+    image: "/2027/Madhurima_Jana.webp",
+  },
+  {
+    name: "Alba Silipo",
+    affiliation: "University of Napoli Federico II, Italy",
+    //title: "Sr. Scientist and Assistant Professor ",
+    researchAreas: ["Bacterial Glycoconjugates", "Host–Microbe Interactions", "NMR & Computational Structural Biology,"],
+    bio: "Expert in microbial glycosciences and structural glycobiology",
+    image: "/2027/Alba_Silipo.webp",
+  },
   // {
   //   name: "Pawel Dydio",
   //   affiliation: "University of Cambridge, UK",
