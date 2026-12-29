@@ -254,6 +254,18 @@ const invitedSpeakers: Speaker[] = [
     bio: "Expert in microbial glycosciences and structural glycobiology",
     image: "/2027/Alba_Silipo.webp",
   },
+  {
+    name: "Pintu Kumar Mandal",
+    affiliation: "CSIR-CDRI Lucknow, India",
+    //title: "Principal Scientist",
+    researchAreas: [
+      "Medicinal Chemistry",
+      "Drug Discovery",
+      "Chemical Biology",
+    ],
+    bio: "Specialist in medicinal chemistry and drug discovery research.",
+    image: "/2027/Pintu_Kumar_Mandal.webp",
+  },
   // {
   //   name: "Pawel Dydio",
   //   affiliation: "University of Cambridge, UK",
@@ -346,17 +358,6 @@ const invitedSpeakers: Speaker[] = [
   //     "Natural Products",
   //   ],
   //   bio: "Expert in synthetic methodology and natural product chemistry.",
-  // },
-  // {
-  //   name: "Pintu Kumar Mandal",
-  //   affiliation: "CSIR-CDRI Lucknow, India",
-  //   title: "Principal Scientist",
-  //   researchAreas: [
-  //     "Medicinal Chemistry",
-  //     "Drug Discovery",
-  //     "Chemical Biology",
-  //   ],
-  //   bio: "Specialist in medicinal chemistry and drug discovery research.",
   // },
   // {
   //   name: "Gopal Chandru Senadi",
