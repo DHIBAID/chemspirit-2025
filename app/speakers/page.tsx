@@ -266,6 +266,53 @@ const invitedSpeakers: Speaker[] = [
     bio: "Specialist in medicinal chemistry and drug discovery research.",
     image: "/2027/Pintu_Kumar_Mandal.webp",
   },
+  {
+    name: "Tanmay Chatterjee",
+    affiliation: "BITS Hyderabad, India",
+    //title: "Principal Scientist",
+    researchAreas: [
+      "Medicinal Chemistry",
+      "Green Organic Synthesis",
+    ],
+    bio: "Specialist in Photo-Electro-Green Synthesis ",
+    image: "/2027/Tanmay_Chatterjee.webp",
+  },
+  {
+    name: "Samir Chikkali",
+    affiliation: "NCL Pune, India",
+    //title: "Principal Scientist",
+    researchAreas: [
+      "Polyolefin Catalysis",
+      "Chemical Recycling & Upcycling",
+      "Bio-Based & Degradable Polymers",
+    ],
+    bio: "Specialist in polymer chemistry, organometallic catalysis, and sustainable plastics ",
+    image: "/2027/Samir_Chikkali.webp",
+  },
+  {
+    name: "Amrita Das",
+    affiliation: "CSIR-CLRI, India",
+    //title: "Principal Scientist",
+    researchAreas: [
+      "Functionalization of Heteroarenes",
+      "Functionalization of benzylamine derivatives ",
+      "C-H functionalization",
+    ],
+    bio: "Specialist in Heterogeneous and Homogeneous catalysis in flow chemistry",
+    image: "/2027/Amrita_Das.webp",
+  },
+ 
+  {
+    name: "Anis Tlili",
+    affiliation: " Directeur de recherche CNRS, France",
+    //title: "Principal Scientist",
+    researchAreas: [
+      "Greenhouse Gas Valorization",
+      "PFAS Alternatives (Project Give-me-five)",
+    ],
+    bio: "Specialist in  catalysis and fluorine chemistry",
+    image: "/2027/Anis_Tlili.webp",
+  },
   // {
   //   name: "Pawel Dydio",
   //   affiliation: "University of Cambridge, UK",
